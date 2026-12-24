@@ -3,7 +3,7 @@
   "decision": "ADR-0002",
   "date": "2026-12-24",
   "kind": "F",
-  "notes": "Choices from the games shared by all Continuum versions. decided_by \"maintainer\" comes from the maintainer's form answers; \"proposal\" fills a question the maintainer delegated. The ME3 ending is deliberately absent.",
+  "notes": "Choices from the games shared by all Continuum versions. decided_by \"maintainer\" comes from the maintainer's form answers; \"proposal_accepted\" fills a question the maintainer delegated and then accepted. The ME3 ending is deliberately absent.",
   "choices": [
     {
       "id": "shepard_gender",
@@ -118,7 +118,7 @@
     {
       "id": "me1_conrad",
       "value": "kind",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "me1_jilani",
@@ -128,17 +128,17 @@
     {
       "id": "me1_kyle",
       "value": "arrested",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "me1_toombs",
       "value": "stopped",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "me1_helena",
       "value": "reformed",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "me2_collector_base",
@@ -378,7 +378,7 @@
     {
       "id": "me3_zaeed",
       "value": "alive",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "me3_balak",
@@ -513,7 +513,7 @@
     {
       "id": "mea_voeld_ai",
       "value": "angara",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "mea_kadara",
@@ -553,7 +553,7 @@
     {
       "id": "mea_akksul",
       "value": "spared",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "mea_kalinda",
@@ -568,7 +568,7 @@
     {
       "id": "mea_aroane",
       "value": "spared",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "mea_primus_deal",
@@ -598,7 +598,7 @@
     {
       "id": "mea_aden",
       "value": "arrested",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "mea_nilken",
@@ -618,12 +618,12 @@
     {
       "id": "mea_formula",
       "value": "nakamoto",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "mea_water",
       "value": "nexus",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "mea_kett_truth",
@@ -633,7 +633,7 @@
     {
       "id": "mea_gil",
       "value": "yes",
-      "decided_by": "proposal"
+      "decided_by": "proposal_accepted"
     },
     {
       "id": "mea_romance",

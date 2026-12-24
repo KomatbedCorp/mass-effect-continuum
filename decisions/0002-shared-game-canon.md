@@ -46,7 +46,7 @@ The maintainer imagines Shepard as a mix of engineer, adept and soldier: an assa
 
 ### Questions the maintainer delegated
 
-The form allowed "decide for me". These 12 answers are proposals and can be changed freely:
+The form allowed "decide for me". These 12 answers were proposed by Claude, and the maintainer accepted them on 2026-12-24:
 
 - **Mass Effect 1:** Conrad Verner treated kindly; Major Kyle surrenders; Toombs is stopped and the scientist arrested; Helena Blake disbands her gang.
 - **Mass Effect 3:** Zaeed survives.
@@ -59,9 +59,9 @@ They follow the mostly Paragon tone of the other answers.
 The form found no direct conflicts. The maintainer then settled the two points it could not decide:
 
 - **Peace after rewriting the heretics.** Rewriting gives no points towards peace, while destroying them gives two ([TheGamer](https://www.thegamer.com/mass-effect-3-save-geth-quarians/)). Peace then depends on Tali not being exiled, Koris being saved, the dispute between Tali and Legion being settled, and the fighter squadrons mission. The maintainer confirmed that Shepard did everything needed for peace, so all four are canon.
-- **Shepard survives Destroy.** This changes the answer first given in the form. The breathing scene requires the largest forces ([RPG Site](https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending)), which matches the answer about readiness. The scene itself shows only a breath, so his later life is fan fiction (F).
+- **Shepard survives Destroy.** This changes the answer first given in the form. The breathing scene requires the largest forces ([RPG Site](https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending)), which matches the answer about readiness. He lives a natural human lifespan, so he is no longer alive in the era of Continuum. The scene itself shows only a breath, so his later life is fan fiction (F).
 
-**Era.** Unchanged from the earlier draft: all versions are set after *Mass Effect: Andromeda*, more than 633 years after the war, with no exact year. This remains a proposal.
+**Era.** Unchanged from the earlier draft: all versions are set after *Mass Effect: Andromeda*, more than 633 years after the war, with no exact year. The maintainer accepted this on 2026-12-24.
 
 ## Consequences by world-state (ME3/MEA)
 
@@ -78,11 +78,9 @@ The form found no direct conflicts. The maintainer then settled the two points i
 
 ## Migration plan and unresolved questions
 
-1. The maintainer confirms or changes the 12 delegated answers.
-2. Decide how long Shepard lives after Destroy. The outlines assume a natural human lifespan, so he is not alive in the era of Continuum.
-3. After PR #7 is on main, map the choices to its world-state dimensions and extend the checker to this file.
-4. Add source records for asari and krogan lifespans before any living witness of the war appears.
+1. After PR #7 is on main, map the choices to its world-state dimensions and extend the checker to this file.
+2. Add source records for asari and krogan lifespans before any living witness of the war appears.
 
 ## Human approval (PR link and reviewer)
 
-The maintainer supplied the choices on 2026-12-24. Approval of the delegated answers and of this PR is pending.
+The maintainer supplied the choices on 2026-12-24. The same day they accepted the delegated answers, the era and Shepard's natural lifespan after Destroy. Approval of this PR is pending.

@@ -70,7 +70,7 @@ All three versions grow from the same game choices: peace on Rannoch and a cured
 
 ## Suggested order
 
-Start with **Control**. It has the strongest opponent, a direct link to Shepard's legacy, and no dependency on The Last Ark. Destroy could follow. Synthesis should wait until the fate of the quarian ark is settled.
+Start with **Control**, as the maintainer agreed; see its [scene plan](control-scenes.md). It has the strongest opponent, a direct link to Shepard's legacy, and no dependency on The Last Ark. Destroy could follow. Synthesis should wait until the fate of the quarian ark is settled.
 
 ## Manual continuity review
 

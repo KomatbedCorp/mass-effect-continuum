@@ -70,7 +70,7 @@ Wszystkie trzy wersje wyrastają z tych samych decyzji z gier: pokoju na Rannoch
 
 ## Proponowana kolejność
 
-Najpierw **Kontrola**. Ma najmocniejszą stronę przeciwną, bezpośrednio wiąże się z dziedzictwem Sheparda i nie zależy od „The Last Ark”. Potem może powstać Zniszczenie. Synteza powinna poczekać, aż rozstrzygnie się los arki quarian.
+Najpierw **Kontrola**, na co zgodził się opiekun projektu; zobacz [plan scen](control-scenes.pl.md). Ma najmocniejszą stronę przeciwną, bezpośrednio wiąże się z dziedzictwem Sheparda i nie zależy od „The Last Ark”. Potem może powstać Zniszczenie. Synteza powinna poczekać, aż rozstrzygnie się los arki quarian.
 
 ## Ręczna kontrola ciągłości
 

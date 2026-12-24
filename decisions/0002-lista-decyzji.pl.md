@@ -2,7 +2,7 @@
 
 [ADR-0002](0002-shared-game-canon.pl.md) · [dane](../data/shared-canon.json)
 
-**Spoilery z całej serii.** Odpowiedzi opiekuna projektu z 24 grudnia 2026. Gwiazdka (*) oznacza propozycję w miejscu, gdzie opiekun wybrał „Zdecyduj za mnie”. Identyfikatory są takie same jak w pliku danych.
+**Spoilery z całej serii.** Odpowiedzi opiekuna projektu z 24 grudnia 2026. Gwiazdka (*) oznacza propozycję Claude’a w miejscu, gdzie opiekun wybrał „Zdecyduj za mnie”; opiekun przyjął te propozycje tego samego dnia. Identyfikatory są takie same jak w pliku danych.
 
 ## Shepard
 

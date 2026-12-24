@@ -46,7 +46,7 @@ Opiekun wyobraża sobie Sheparda jako połączenie inżyniera, adepta i żołnie
 
 ### Pytania zostawione Claude’owi
 
-Formularz pozwalał wybrać „Zdecyduj za mnie”. Te 12 odpowiedzi to propozycje i można je swobodnie zmienić:
+Formularz pozwalał wybrać „Zdecyduj za mnie”. Te 12 odpowiedzi zaproponował Claude, a opiekun projektu przyjął je 24 grudnia 2026:
 
 - **Mass Effect 1:** Conrad Verner potraktowany życzliwie; major Kyle się poddaje; Toombs powstrzymany, a naukowiec aresztowany; Helena Blake rozwiązuje gang.
 - **Mass Effect 3:** Zaeed przeżywa.
@@ -59,9 +59,9 @@ Pasują do raczej idealistycznego tonu pozostałych odpowiedzi.
 Formularz nie wykrył bezpośrednich sprzeczności. Dwie kwestie, których nie mógł rozstrzygnąć, wyjaśnił potem opiekun projektu:
 
 - **Pokój po przeprogramowaniu heretyków.** Przeprogramowanie nie daje punktów do pokoju, a zniszczenie daje dwa ([TheGamer](https://www.thegamer.com/mass-effect-3-save-geth-quarians/)). Pokój zależy wtedy od tego, że Tali nie została wygnana, Koris ocalał, spór Tali z Legionem załagodzono i wykonano misję z myśliwcami gethów. Opiekun potwierdził, że Shepard zrobił wszystko, czego wymagał pokój, więc wszystkie cztery warunki należą do kanonu.
-- **Shepard przeżywa Zniszczenie.** To zmiana względem pierwszej odpowiedzi w formularzu. Scena oddechu wymaga największych sił ([RPG Site](https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending)), co zgadza się z odpowiedzią o gotowości. Sama scena pokazuje tylko oddech, więc jego dalsze życie jest twórczością fanowską (F).
+- **Shepard przeżywa Zniszczenie.** To zmiana względem pierwszej odpowiedzi w formularzu. Scena oddechu wymaga największych sił ([RPG Site](https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending)), co zgadza się z odpowiedzią o gotowości. Shepard dożywa zwykłego ludzkiego wieku, więc w epoce „Continuum” już go nie ma. Sama scena pokazuje tylko oddech, więc jego dalsze życie jest twórczością fanowską (F).
 
-**Epoka.** Bez zmian względem poprzedniego szkicu: wszystkie wersje dzieją się po *Mass Effect: Andromeda*, ponad 633 lata po wojnie, bez dokładnego roku. To nadal propozycja.
+**Epoka.** Bez zmian względem poprzedniego szkicu: wszystkie wersje dzieją się po *Mass Effect: Andromeda*, ponad 633 lata po wojnie, bez dokładnego roku. Opiekun projektu przyjął to 24 grudnia 2026.
 
 ## Skutki dla stanu świata
 
@@ -78,11 +78,9 @@ Formularz nie wykrył bezpośrednich sprzeczności. Dwie kwestie, których nie m
 
 ## Dalsze kroki i otwarte pytania
 
-1. Opiekun projektu potwierdza lub zmienia 12 odpowiedzi zostawionych Claude’owi.
-2. Trzeba ustalić, jak długo Shepard żyje po Zniszczeniu. Zarysy zakładają zwykłą długość ludzkiego życia, więc w epoce „Continuum” już go nie ma.
-3. Gdy PR 7 trafi na main, decyzje trzeba powiązać z jego wymiarami stanu świata i objąć nowy plik kontrolą.
-4. Zanim pojawi się żyjący świadek wojny, potrzebne są źródła o długości życia asari i krogan.
+1. Gdy PR 7 trafi na main, decyzje trzeba powiązać z jego wymiarami stanu świata i objąć nowy plik kontrolą.
+2. Zanim pojawi się żyjący świadek wojny, potrzebne są źródła o długości życia asari i krogan.
 
 ## Zatwierdzenie przez człowieka
 
-Opiekun projektu podał decyzje 24 grudnia 2026. Zatwierdzenie odpowiedzi zostawionych Claude’owi i tego PR-a jeszcze oczekuje.
+Opiekun projektu podał decyzje 24 grudnia 2026. Tego samego dnia przyjął odpowiedzi zostawione Claude’owi, epokę i zwykłą długość życia Sheparda po Zniszczeniu. Zatwierdzenie tego PR-a jeszcze oczekuje.

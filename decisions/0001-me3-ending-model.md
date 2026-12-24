@@ -127,8 +127,8 @@ These are starting points for discussion (F), not approved plots.
 
 1. The maintainer confirms or changes the proposed scope, including the place of Refusal.
 2. PRs #5, #7 and #9 are reviewed, so that the evidence cited here is on main before this ADR becomes `accepted`.
-3. The maintainer confirms the delegated answers and the era in [ADR-0002](0002-shared-game-canon.md).
-4. The maintainer reviews the [proposed outlines](../story/outlines.md), followed by the choice of which to write first.
+3. Done: the maintainer accepted the shared canon and the era in [ADR-0002](0002-shared-game-canon.md).
+4. The maintainer reviews the [proposed outlines](../story/outlines.md), and has chosen to begin with Control. Its [scene plan](../story/control-scenes.md) awaits review.
 5. A later change of model requires a superseding ADR.
 
 Unresolved: whether all versions share an era and a protagonist, and how far damage to synthetic life reached beyond the known casualties.

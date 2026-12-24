@@ -127,8 +127,8 @@ To punkty wyjścia do rozmowy (F), a nie zatwierdzone fabuły.
 
 1. Opiekun projektu potwierdza lub zmienia proponowany zakres, w tym miejsce Odmowy.
 2. PR-y 5, 7 i 9 przechodzą recenzję, żeby cytowane dowody były na main, zanim ta decyzja dostanie status `accepted`.
-3. Opiekun projektu potwierdza odpowiedzi zostawione Claude’owi i epokę w [ADR-0002](0002-shared-game-canon.pl.md).
-4. Opiekun projektu ocenia [proponowane zarysy](../story/outlines.pl.md), a potem następuje wybór tej, która zostanie napisana jako pierwsza.
+3. Gotowe: opiekun projektu przyjął wspólny kanon i epokę w [ADR-0002](0002-shared-game-canon.pl.md).
+4. Opiekun projektu ocenia [proponowane zarysy](../story/outlines.pl.md), a na początek wybrał Kontrolę. Jej [plan scen](../story/control-scenes.pl.md) czeka na ocenę.
 5. Późniejsza zmiana modelu wymaga nowej decyzji zastępującej tę.
 
 Otwarte pozostaje, czy wszystkie wersje mają wspólną epokę i bohatera oraz jak daleko poza znane ofiary sięgnęły zniszczenia życia syntetycznego.
