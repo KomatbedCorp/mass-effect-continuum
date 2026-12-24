@@ -8,6 +8,8 @@ A proposed literary bridge after Mass Effect: Andromeda and the canon novel Anni
 ## Continuum
 A proposed future story about the long-term consequences of Shepard's choices and the encounter of different galactic civilizations. Themes include sovereignty, security, loyalty, scientific responsibility and the price of peace. We explore competing political blocs, synthetic life and the Andromeda Initiative without repeating the Reaper War.
 
+Proposed and not yet approved: [three outlines, one per supported ending](outlines.md) (full spoilers, [PL](outlines.pl.md)).
+
 ## Milestones
 - Audit canon, all endings and tie-ins.
 - Build a source register, conditional chronology, character and faction records.

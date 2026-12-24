@@ -127,8 +127,8 @@ To punkty wyjścia do rozmowy (F), a nie zatwierdzone fabuły.
 
 1. Opiekun projektu potwierdza lub zmienia proponowany zakres, w tym miejsce Odmowy.
 2. PR-y 5, 7 i 9 przechodzą recenzję, żeby cytowane dowody były na main, zanim ta decyzja dostanie status `accepted`.
-3. Kolejna decyzja ustala wyniki Rannoch i genofagium, los Sheparda w każdej wersji oraz epokę.
-4. Powstają krótkie zarysy wszystkich trzech wersji, a potem wybór tej, która zostanie napisana jako pierwsza.
+3. Kolejna decyzja ustala wyniki Rannoch i genofagium, los Sheparda w każdej wersji oraz epokę. Propozycja jest w [ADR-0002](0002-version-world-states.pl.md).
+4. Opiekun projektu ocenia [proponowane zarysy](../story/outlines.pl.md), a potem następuje wybór tej, która zostanie napisana jako pierwsza.
 5. Późniejsza zmiana modelu wymaga nowej decyzji zastępującej tę.
 
 Otwarte pozostaje, czy wszystkie wersje mają wspólną epokę i bohatera oraz jak daleko poza znane ofiary sięgnęły zniszczenia życia syntetycznego.
