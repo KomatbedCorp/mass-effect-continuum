@@ -1,0 +1,22 @@
+name: Continuity or canon issue
+description: Report a contradiction, chronology error or unsupported lore claim.
+title: "[Continuity]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What contradicts what?
+      description: File paths, stable IDs, relevant wording, year and world state.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source or reasoning
+      description: URL, game/DLC/mission, page/timecode and source classification.
+    validations:
+      required: true
+  - type: textarea
+    id: effect
+    attributes:
+      label: Downstream consequences and proposed resolution

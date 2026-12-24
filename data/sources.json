@@ -1,0 +1,47 @@
+[
+  {
+    "id": "SRC-N7-2023",
+    "title": "EA forum: First Packet Intercepted",
+    "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-en/first-packet-intercepted-/9165184",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "public web text",
+    "notes": "Official community manager publication of transmission text."
+  },
+  {
+    "id": "SRC-N7-2025",
+    "title": "N7 Day 2025 Krogan Civil War Page",
+    "url": "https://www.ea.com/games/mass-effect/411826207",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "public web text",
+    "notes": "Artwork title; year of depicted event not provided."
+  },
+  {
+    "id": "SRC-ANNIHILATION",
+    "title": "BioWare: Announcing Mass Effect: Annihilation",
+    "url": "https://blog.bioware.com/2017/10/25/mass-effect-anihilation/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "public web text",
+    "notes": "Publisher announcement, not full novel text."
+  },
+  {
+    "id": "SRC-VALENTE-AMA",
+    "title": "Cat Valente AMA, November 23 2026",
+    "url": "https://www.reddit.com/r/masseffect/comments/1y35n8q/this_is_cat_valente_writer_of_mass_effect/",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "public web text",
+    "notes": "Developer comments on work in progress; NDA limits details."
+  },
+  {
+    "id": "SRC-DANTICS-REPORT",
+    "title": "PC Gamer reporting on Dantics",
+    "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-5-was-set-in-a-galactic-cold-war-new-leak-claims-and-all-3-endings-were-wrapped-into-1/",
+    "kind": "R",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary report",
+    "notes": "Not independent verification of Dantics's claimed role."
+  }
+]

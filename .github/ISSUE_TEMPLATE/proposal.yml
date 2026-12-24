@@ -1,0 +1,21 @@
+name: Narrative or research proposal
+description: Suggest a source, character arc, plot decision or improvement.
+title: "[Proposal]: "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea and problem it solves
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Alternatives, evidence and consequences
+      description: Mark canon, speculation and original fiction separately.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Rights or spoiler considerations

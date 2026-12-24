@@ -1,0 +1,17 @@
+name: Continuity
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  continuity-check:
+    name: continuity-check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 tools/check_continuity.py
+      - run: python3 -m unittest discover -s tools/tests
