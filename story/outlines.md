@@ -4,23 +4,23 @@
 
 **Status: proposed, not approved. Full spoilers for these stories and the trilogy.** Everything below that goes beyond the published games is original fan fiction (F), not a leak or a reconstruction of the cancelled game. Characters are described by role; names come later.
 
-All three versions grow from the same game choices: peace on Rannoch, a cured genophage and a dead Shepard. Only the ending of Mass Effect 3 differs. All three ask who has the right to secure peace, and at what price. Each answers through a different plot.
+All three versions grow from the same game choices: peace on Rannoch and a cured genophage. Only the ending of Mass Effect 3 differs, and with it Shepard's fate: he survives the war in Destroy and gives his life in the other two. All three ask who has the right to secure peace, and at what price. Each answers through a different plot.
 
 ## Destroy: the price of victory
 
-**World.** The Reapers are gone. So are EDI and the geth, who had made peace with the quarians shortly before. Legion gave itself for that peace. Worlds reconnect slowly as relays are repaired. On Rannoch, quarians still live among systems the geth left behind.
+**World.** The Reapers are gone. So are EDI and the geth, who had made peace with the quarians shortly before. Legion gave itself for that peace. John Shepard survived, grew old with Ashley Williams and died centuries before this story. He is remembered as the hero who saved everyone. Worlds reconnect slowly as relays are repaired. On Rannoch, quarians still live among systems the geth left behind.
 
 **Protagonist.** A quarian archivist who maintains a silent geth site as a memorial. She wants the dead remembered truthfully, but avoids the living politics around them.
 
 **Opponent.** The head of the relay authority, who has kept isolated worlds fed and is convinced that new synthetic minds will mean a new war. The authority controls relay schedules, but depends on parts and engineers from member worlds.
 
 1. **Beginning.** Repair systems on a relay ask not to be shut down. They are a new kind of mind, with no memory of the geth. The archivist is called in to declare them mere geth remnants, which would make them property.
-2. **Escalation.** She refuses and searches the old records. The public story says the geth fell in battle. Crucible data shows that the victory itself killed them, and that postwar governments hid it.
+2. **Escalation.** She refuses and searches the old records. The public story says the geth fell in battle. Then she finds sealed testimony by John Shepard himself. He says that the Crucible killed them, that he knew it would when he chose, and that he wanted this known. Postwar governments classified it to protect their hero and the peace.
 3. **Turn.** The authority has built a small weapon on the same principle, as a deterrent. Using it needs a working relay, which the new minds maintain.
-4. **Climax.** The authority prepares to fire. The archivist publishes the records, and the engineers of several worlds stop work. The new minds could seize the network, but choose to shut down the one relay the weapon needs.
-5. **Ending.** The weapon is dismantled and the new minds gain legal standing. The lost relay cuts off several worlds for a generation, Rannoch among them. The geth do not return. The archivist goes home knowing she may never leave again.
+4. **Climax.** The authority prepares to fire. The archivist publishes Shepard's testimony, and the engineers of several worlds stop work. The new minds could seize the network, but choose to shut down the one relay the weapon needs.
+5. **Ending.** The weapon is dismantled and the new minds gain legal standing. The lost relay cuts off several worlds for a generation, Rannoch among them. The geth do not return, and their names stand beside Shepard's in the history of the war. The archivist goes home knowing she may never leave again.
 
-**Answer.** A victory has to be owned by those who benefit from it.
+**Answer.** A victory has to be owned, by the one who chose it and by those who benefit from it.
 
 ## Control: the guardian's silence
 
@@ -58,7 +58,8 @@ All three versions grow from the same game choices: peace on Rannoch, a cured ge
 
 | Issue | Affects |
 |---|---|
-| How far the Crucible's effects could be identified afterwards, and by whom | Destroy |
+| What exactly Shepard was told about the cost before choosing, and what he could prove afterwards | Destroy |
+| How his testimony stayed sealed for centuries, and what Ashley knew | Destroy |
 | Whether the intelligence keeps Shepard's memories. The games leave the continuity of consciousness open. | Control |
 | How altered survey data stayed hidden for centuries, and why independent surveys missed it | Control |
 | Why Ashley's recording survived, and who kept it | Control |
@@ -73,9 +74,9 @@ Start with **Control**. It has the strongest opponent, a direct link to Shepard'
 
 ## Manual continuity review
 
-- **Canon and evidence:** provisional; the shared history follows ADR-0002; two points in it still need checking in the games.
+- **Canon and evidence:** provisional; the shared history follows ADR-0002.
 - **Chronology and distance:** provisional; all versions follow Andromeda, with no exact year. No travel between galaxies is assumed.
-- **Characters:** PASS for outlines; no trilogy character returns alive. Ashley Williams appears only through a recording.
+- **Characters:** PASS for outlines; no trilogy character appears alive. Shepard and Ashley Williams appear only through recordings.
 - **Causality:** provisional; each opponent has a goal, means and limits, and the open issues are listed above.
 - **World-state:** PASS; each outline belongs to one ending and does not judge the others.
 - **Mysteries:** PASS; the Benefactor is not used or identified.

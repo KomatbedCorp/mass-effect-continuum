@@ -113,7 +113,7 @@ These are starting points for discussion (F), not approved plots.
 - **`me3_ending`:** Continuum records use `destroy`, `control` or `synthesis`. Records about `refusal` stay, since they describe the games.
 - **`rannoch`:** peace in all versions (ADR-0002). The surviving geth are then lost in Destroy.
 - **`genophage` and Tuchanka leadership:** cured under Wrex in all versions (ADR-0002).
-- **`shepard_fate`:** biological Shepard is dead in Control and Synthesis. ADR-0002 makes the same choice for Destroy.
+- **`shepard_fate`:** biological Shepard is dead in Control and Synthesis. In Destroy he survives the war (ADR-0002).
 - **Relays:** Reapers can help rebuild in Control and Synthesis. In Destroy the work needs other resources and probably more time.
 - **Andromeda:** no effect of the Crucible is assumed there. Ryder's choices remain open.
 

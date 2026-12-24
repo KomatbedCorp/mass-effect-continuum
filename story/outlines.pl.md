@@ -4,23 +4,23 @@
 
 **Status: propozycja, niezatwierdzona. Pełne spoilery tych historii i trylogii.** Wszystko, co wykracza poza wydane gry, jest oryginalną twórczością fanowską (F), a nie przeciekiem ani rekonstrukcją anulowanej gry. Postacie opisuję przez role, a imiona dostaną później.
 
-Wszystkie trzy wersje wyrastają z tych samych decyzji z gier: pokoju na Rannoch, wyleczonego genofagium i śmierci Sheparda. Różni je tylko finał ME3. Wszystkie pytają, kto ma prawo pilnować pokoju i za jaką cenę. Każda odpowiada inną fabułą.
+Wszystkie trzy wersje wyrastają z tych samych decyzji z gier: pokoju na Rannoch i wyleczonego genofagium. Różni je tylko finał ME3, a razem z nim los Sheparda: w Zniszczeniu przeżywa wojnę, a w dwóch pozostałych oddaje życie. Wszystkie pytają, kto ma prawo pilnować pokoju i za jaką cenę. Każda odpowiada inną fabułą.
 
 ## Zniszczenie: cena zwycięstwa
 
-**Świat.** Żniwiarzy nie ma. Nie ma też EDI ani gethów, które krótko wcześniej zawarły pokój z quarianami. Legion oddał za ten pokój życie. Światy powoli odzyskują łączność w miarę naprawy przekaźników. Na Rannoch quarianie nadal żyją wśród systemów, które zostały po gethach.
+**Świat.** Żniwiarzy nie ma. Nie ma też EDI ani gethów, które krótko wcześniej zawarły pokój z quarianami. Legion oddał za ten pokój życie. John Shepard przeżył, zestarzał się u boku Ashley Williams i zmarł całe stulecia przed tą historią. Pamięta się go jako bohatera, który uratował wszystkich. Światy powoli odzyskują łączność w miarę naprawy przekaźników. Na Rannoch quarianie nadal żyją wśród systemów, które zostały po gethach.
 
 **Bohaterka.** Quariańska archiwistka, która opiekuje się milczącym ośrodkiem gethów jak miejscem pamięci. Chce, by mówiono prawdę o zmarłych, ale unika polityki żywych.
 
 **Strona przeciwna.** Osoba kierująca urzędem przekaźników. Dzięki niej odcięte światy miały co jeść. Jest przekonana, że nowe syntetyczne umysły oznaczają nową wojnę. Urząd decyduje o ruchu przez przekaźniki, ale zależy od części i inżynierów z innych światów.
 
 1. **Początek.** Systemy naprawcze jednego z przekaźników proszą, żeby ich nie wyłączać. To nowy rodzaj umysłu, bez pamięci gethów. Archiwistka ma orzec, że to tylko pozostałości po gethach, czyli czyjaś własność.
-2. **Narastanie.** Odmawia i przeszukuje stare zapisy. Według oficjalnej wersji gethy poległy w walce. Dane z Tygla pokazują, że zabiło je samo zwycięstwo, a powojenne rządy to ukryły.
+2. **Narastanie.** Odmawia i przeszukuje stare zapisy. Według oficjalnej wersji gethy poległy w walce. Potem trafia na utajnione zeznanie samego Johna Sheparda. Mówi w nim, że gethy zabił Tygiel, że wiedział o tym, gdy wybierał, i że chce, by to było jawne. Powojenne rządy ukryły zeznanie, żeby chronić bohatera i pokój.
 3. **Zwrot.** Urząd zbudował małą broń działającą na tej samej zasadzie, żeby odstraszać. Do jej użycia potrzebny jest działający przekaźnik, a utrzymują go nowe umysły.
-4. **Kulminacja.** Urząd szykuje się do strzału. Archiwistka ujawnia zapisy, a inżynierowie z kilku światów przerywają pracę. Nowe umysły mogłyby przejąć całą sieć, ale wyłączają tylko ten jeden przekaźnik, którego potrzebuje broń.
-5. **Finał.** Broń zostaje rozebrana, a nowe umysły zyskują prawa. Utrata przekaźnika odcina kilka światów na całe pokolenie, w tym Rannoch. Gethy nie wracają. Archiwistka wraca do domu ze świadomością, że może go już nigdy nie opuścić.
+4. **Kulminacja.** Urząd szykuje się do strzału. Archiwistka ujawnia zeznanie Sheparda, a inżynierowie z kilku światów przerywają pracę. Nowe umysły mogłyby przejąć całą sieć, ale wyłączają tylko ten jeden przekaźnik, którego potrzebuje broń.
+5. **Finał.** Broń zostaje rozebrana, a nowe umysły zyskują prawa. Utrata przekaźnika odcina kilka światów na całe pokolenie, w tym Rannoch. Gethy nie wracają, ale w historii wojny ich imiona stają obok imienia Sheparda. Archiwistka wraca do domu ze świadomością, że może go już nigdy nie opuścić.
 
-**Odpowiedź.** Za zwycięstwo odpowiadają ci, którzy z niego korzystają.
+**Odpowiedź.** Za zwycięstwo odpowiada ten, kto je wybrał, i ci, którzy z niego korzystają.
 
 ## Kontrola: milczenie strażnika
 
@@ -58,7 +58,8 @@ Wszystkie trzy wersje wyrastają z tych samych decyzji z gier: pokoju na Rannoch
 
 | Kwestia | Dotyczy |
 |---|---|
-| Na ile i przez kogo skutki Tygla mogły zostać później rozpoznane | Zniszczenie |
+| Co dokładnie Shepard usłyszał o cenie przed wyborem i co mógł potem udowodnić | Zniszczenie |
+| Jak zeznanie pozostało tajne przez stulecia i co wiedziała Ashley | Zniszczenie |
 | Czy inteligencja zachowuje wspomnienia Sheparda. Gry nie rozstrzygają ciągłości świadomości. | Kontrola |
 | Jak fałszowanie pomiarów pozostało tajemnicą przez stulecia i dlaczego nie wykryły go niezależne badania | Kontrola |
 | Dlaczego nagranie Ashley przetrwało i kto je przechował | Kontrola |
@@ -73,9 +74,9 @@ Najpierw **Kontrola**. Ma najmocniejszą stronę przeciwną, bezpośrednio wią�
 
 ## Ręczna kontrola ciągłości
 
-- **Kanon i dowody:** wstępnie; wspólna historia wynika z ADR-0002; dwie jej kwestie trzeba jeszcze sprawdzić w grach.
+- **Kanon i dowody:** wstępnie; wspólna historia wynika z ADR-0002.
 - **Chronologia i odległości:** wstępnie; wszystkie wersje dzieją się po Andromedzie, bez dokładnego roku. Nie zakładam podróży między galaktykami.
-- **Postacie:** PASS dla zarysów; żadna postać z trylogii nie wraca żywa. Ashley Williams pojawia się tylko w nagraniu.
+- **Postacie:** PASS dla zarysów; żadna postać z trylogii nie pojawia się żywa. Shepard i Ashley Williams są obecni tylko w nagraniach.
 - **Przyczynowość:** wstępnie; każda strona przeciwna ma cel, środki i ograniczenia, a otwarte kwestie są wymienione wyżej.
 - **Stan świata:** PASS; każdy zarys należy do jednego zakończenia i nie ocenia pozostałych.
 - **Tajemnice:** PASS; Dobroczyńca się nie pojawia i nie zostaje zidentyfikowany.

@@ -113,7 +113,7 @@ To punkty wyjścia do rozmowy (F), a nie zatwierdzone fabuły.
 - **`me3_ending`:** zapisy „Continuum” używają wartości `destroy`, `control` lub `synthesis`. Zapisy o `refusal` zostają, bo opisują gry.
 - **`rannoch`:** pokój we wszystkich wersjach (ADR-0002). Ocalałe gethy giną potem w Zniszczeniu.
 - **`genophage` i przywództwo na Tuchance:** wyleczone pod wodzą Wrexa we wszystkich wersjach (ADR-0002).
-- **`shepard_fate`:** w Kontroli i Syntezie biologiczne życie Sheparda się kończy. ADR-0002 przyjmuje to samo dla Zniszczenia.
+- **`shepard_fate`:** w Kontroli i Syntezie biologiczne życie Sheparda się kończy. W Zniszczeniu przeżywa wojnę (ADR-0002).
 - **Przekaźniki:** w Kontroli i Syntezie Żniwiarze mogą pomóc w odbudowie. W Zniszczeniu potrzeba innych zasobów i prawdopodobnie więcej czasu.
 - **Andromeda:** nie zakładamy tam żadnego działania Tygla. Decyzje Rydera pozostają otwarte.
 

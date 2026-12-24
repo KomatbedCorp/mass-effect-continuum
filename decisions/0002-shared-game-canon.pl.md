@@ -17,7 +17,7 @@ Jakie decyzje z gier stoją za „Continuum”? Opiekun postanowił, że będą 
 ## Dowody i identyfikatory
 
 - Wybór jednego zestawu to decyzja fanowska (F). Nie opisuje oficjalnego kanonu.
-- Wyniki w grach: CLM-ME3-RANNOCH-PEACE, CLM-ME3-RANNOCH-PEACE-PREREQ, CLM-ME3-LEGION-PEACE, CLM-ME3-GENOPHAGE-CURE, CLM-ME3-MORDIN-CURE, CLM-ME3-MAELON-DATA, CLM-ME3-RACHNI-QUEEN, CLM-ME3-DESTROY-DEATH.
+- Wyniki w grach: CLM-ME3-RANNOCH-PEACE, CLM-ME3-RANNOCH-PEACE-PREREQ, CLM-ME3-LEGION-PEACE, CLM-ME3-GENOPHAGE-CURE, CLM-ME3-MORDIN-CURE, CLM-ME3-MAELON-DATA, CLM-ME3-RACHNI-QUEEN, CLM-ME3-DESTROY-BREATH.
 - Epoka: CLM-CHRONO-MEA-2819.
 - Wiele mniejszych decyzji nie ma jeszcze wpisu w rejestrze źródeł.
 
@@ -37,7 +37,7 @@ Jakie decyzje z gier stoją za „Continuum”? Opiekun postanowił, że będą 
 | Mass Effect 1 | Virmire przeżywają Ashley, Wrex i Kirrahe. Królowa raknii jest wolna. Rada ocalona. Radnym zostaje Anderson. |
 | Mass Effect 2 | Przeżywa cała drużyna i załoga, wszyscy lojalni. Baza Zbieraczy zniszczona. Dane Maelona zachowane. Heretycy gethów przeprogramowani. Tali uniewinniona, a wina jej ojca zatajona. |
 | Mass Effect 3 | Genofagium wyleczone, Mordin oddaje za to życie. Quarianie i gethy zawierają pokój, a Legion się poświęca. Raknii znów uratowane. Do wojny dołączają Javik, Lewiatan i Omega Arii. EDI jest z Jokerem, a Garrus z Tali. |
-| Shepard po Zniszczeniu | Nie żyje. W Kontroli i Syntezie wymaga tego sam finał. |
+| Shepard po Zniszczeniu | Przeżywa wojnę i dożywa swoich dni. W Kontroli i Syntezie życie odbiera mu sam finał. |
 | Andromeda | Pionierem jest Scott Ryder, związany z Peebee. Pionierami są też Raeka, Vederia i Avitus. Kadarą rządzi Sloane. Rdzeń mają kroganie. Heleusa reprezentuje Moshae Sjefa. Dunn przeżywa. Odzyskano wszystkie wspomnienia Aleca. |
 
 ### Umiejętności Sheparda
@@ -56,16 +56,16 @@ Pasują do raczej idealistycznego tonu pozostałych odpowiedzi.
 
 ### Czy taki zestaw jest możliwy?
 
-Formularz nie wykrył bezpośrednich sprzeczności. Dwie rzeczy warto sprawdzić w grach:
+Formularz nie wykrył bezpośrednich sprzeczności. Dwie kwestie, których nie mógł rozstrzygnąć, wyjaśnił potem opiekun projektu:
 
-- **Pokój po przeprogramowaniu heretyków.** Przeprogramowanie nie daje punktów do pokoju, a zniszczenie daje dwa ([TheGamer](https://www.thegamer.com/mass-effect-3-save-geth-quarians/)). Pokój zależy wtedy od tego, że Tali nie została wygnana, Koris ocalał, spór Tali z Legionem załagodzono i wykonano misję z myśliwcami gethów. Dwa pierwsze warunki są w kanonie, a dwa ostatnie przyjmuję dodatkowo.
-- **Duże siły, a mimo to śmierć Sheparda w Zniszczeniu.** Scena oddechu wymaga większych sił niż finał z małymi zniszczeniami ([RPG Site](https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending)). Siły są więc duże, ale poniżej tego progu.
+- **Pokój po przeprogramowaniu heretyków.** Przeprogramowanie nie daje punktów do pokoju, a zniszczenie daje dwa ([TheGamer](https://www.thegamer.com/mass-effect-3-save-geth-quarians/)). Pokój zależy wtedy od tego, że Tali nie została wygnana, Koris ocalał, spór Tali z Legionem załagodzono i wykonano misję z myśliwcami gethów. Opiekun potwierdził, że Shepard zrobił wszystko, czego wymagał pokój, więc wszystkie cztery warunki należą do kanonu.
+- **Shepard przeżywa Zniszczenie.** To zmiana względem pierwszej odpowiedzi w formularzu. Scena oddechu wymaga największych sił ([RPG Site](https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending)), co zgadza się z odpowiedzią o gotowości. Sama scena pokazuje tylko oddech, więc jego dalsze życie jest twórczością fanowską (F).
 
 **Epoka.** Bez zmian względem poprzedniego szkicu: wszystkie wersje dzieją się po *Mass Effect: Andromeda*, ponad 633 lata po wojnie, bez dokładnego roku. To nadal propozycja.
 
 ## Skutki dla stanu świata
 
-- **Zniszczenie:** pokój na Rannoch i związek EDI z Jokerem sprawiają, że strata życia syntetycznego boli bardziej. Giną też przeprogramowani heretycy.
+- **Zniszczenie:** pokój na Rannoch i związek EDI z Jokerem sprawiają, że strata życia syntetycznego boli bardziej. W tym finale gethy, także przeprogramowani heretycy, nadal giną. Shepard przeżywa i musi z tym żyć.
 - **Kontrola i Synteza:** na Rannoch żyją razem gethy i quarianie, a kroganie pod wodzą Wrexa są wyleczeni. Konflikt musi wynikać z finału, a nie z niezagojonej rany wojennej.
 - **Przeprogramowani heretycy:** Shepard już raz zmienił czyjeś umysły bez zgody. Najwięcej znaczy to w Syntezie.
 - **Dobroczyńca:** Ryder wie, że taka osoba istnieje, ale nie wie, kto to jest.
@@ -79,7 +79,7 @@ Formularz nie wykrył bezpośrednich sprzeczności. Dwie rzeczy warto sprawdzić
 ## Dalsze kroki i otwarte pytania
 
 1. Opiekun projektu potwierdza lub zmienia 12 odpowiedzi zostawionych Claude’owi.
-2. Trzeba sprawdzić w grach dwie kwestie opisane wyżej.
+2. Trzeba ustalić, jak długo Shepard żyje po Zniszczeniu. Zarysy zakładają zwykłą długość ludzkiego życia, więc w epoce „Continuum” już go nie ma.
 3. Gdy PR 7 trafi na main, decyzje trzeba powiązać z jego wymiarami stanu świata i objąć nowy plik kontrolą.
 4. Zanim pojawi się żyjący świadek wojny, potrzebne są źródła o długości życia asari i krogan.
 

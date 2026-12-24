@@ -123,7 +123,7 @@
 | Śmierć Człowieka Iluzji | Przekonany, odbiera sobie życie | `me3_tim` |
 | Ostateczny partner Sheparda | Ashley | `me3_romance` |
 | Siły zebrane przed bitwą o Ziemię | Duże: najmniejsze możliwe straty | `me3_readiness` |
-| Shepard po Zniszczeniu | Nie żyje | `shepard_fate` |
+| Shepard po Zniszczeniu | Przeżył | `shepard_fate` |
 
 ## Andromeda
 

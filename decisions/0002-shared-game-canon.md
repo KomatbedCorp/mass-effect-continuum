@@ -17,7 +17,7 @@ Which choices from the games lie behind Continuum? The maintainer decided that a
 ## Evidence and IDs (K/O/T/R/H/F)
 
 - Choosing one set is a fan decision (F). It does not describe an official canon.
-- Outcomes in the games: CLM-ME3-RANNOCH-PEACE, CLM-ME3-RANNOCH-PEACE-PREREQ, CLM-ME3-LEGION-PEACE, CLM-ME3-GENOPHAGE-CURE, CLM-ME3-MORDIN-CURE, CLM-ME3-MAELON-DATA, CLM-ME3-RACHNI-QUEEN, CLM-ME3-DESTROY-DEATH.
+- Outcomes in the games: CLM-ME3-RANNOCH-PEACE, CLM-ME3-RANNOCH-PEACE-PREREQ, CLM-ME3-LEGION-PEACE, CLM-ME3-GENOPHAGE-CURE, CLM-ME3-MORDIN-CURE, CLM-ME3-MAELON-DATA, CLM-ME3-RACHNI-QUEEN, CLM-ME3-DESTROY-BREATH.
 - Era: CLM-CHRONO-MEA-2819.
 - Many smaller choices have no source record yet.
 
@@ -37,7 +37,7 @@ Which choices from the games lie behind Continuum? The maintainer decided that a
 | Mass Effect 1 | Ashley, Wrex and Kirrahe survive Virmire. The rachni queen is freed. The Council is saved. Anderson becomes councilor. |
 | Mass Effect 2 | The whole squad and crew survive, all loyal. The Collector base is destroyed. Maelon's data is kept. The geth heretics are rewritten. Tali is cleared, with her father's guilt concealed. |
 | Mass Effect 3 | The genophage is cured and Mordin dies for it. Quarians and geth make peace and Legion is sacrificed. The rachni are rescued again. Javik, Leviathan and Aria's Omega join the war. EDI and Joker are together, as are Garrus and Tali. |
-| Shepard after Destroy | Dead. In Control and Synthesis the ending itself requires it. |
+| Shepard after Destroy | Survives the war and lives out his life. In Control and Synthesis the ending itself takes his life. |
 | Andromeda | Scott Ryder is Pathfinder, with Peebee as partner. Raeka, Vederia and Avitus are Pathfinders. Sloane rules Kadara. The krogan hold the drive core. Moshae Sjefa represents Heleus. Dunn survives. All of Alec's memories are recovered. |
 
 ### Shepard's skills
@@ -56,16 +56,16 @@ They follow the mostly Paragon tone of the other answers.
 
 ### Is the combination possible?
 
-The form found no direct conflicts. Two points deserve a check in the games:
+The form found no direct conflicts. The maintainer then settled the two points it could not decide:
 
-- **Peace after rewriting the heretics.** Rewriting gives no points towards peace, while destroying them gives two ([TheGamer](https://www.thegamer.com/mass-effect-3-save-geth-quarians/)). Peace then depends on Tali not being exiled, Koris being saved, the dispute between Tali and Legion being settled, and the fighter squadrons mission. The first two are in the canon; the last two are now assumed as well.
-- **Strong forces, but Shepard dies in Destroy.** The breathing scene needs more strength than a low-damage ending does ([RPG Site](https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending)). Forces are therefore large, but below that threshold.
+- **Peace after rewriting the heretics.** Rewriting gives no points towards peace, while destroying them gives two ([TheGamer](https://www.thegamer.com/mass-effect-3-save-geth-quarians/)). Peace then depends on Tali not being exiled, Koris being saved, the dispute between Tali and Legion being settled, and the fighter squadrons mission. The maintainer confirmed that Shepard did everything needed for peace, so all four are canon.
+- **Shepard survives Destroy.** This changes the answer first given in the form. The breathing scene requires the largest forces ([RPG Site](https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending)), which matches the answer about readiness. The scene itself shows only a breath, so his later life is fan fiction (F).
 
 **Era.** Unchanged from the earlier draft: all versions are set after *Mass Effect: Andromeda*, more than 633 years after the war, with no exact year. This remains a proposal.
 
 ## Consequences by world-state (ME3/MEA)
 
-- **Destroy:** peace on Rannoch and EDI's relationship with Joker make the loss of synthetic life heavier. The rewritten heretics are lost as well.
+- **Destroy:** peace on Rannoch and EDI's relationship with Joker make the loss of synthetic life heavier. The geth, including the rewritten heretics, are still lost in this ending. Shepard survives and has to live with that.
 - **Control and Synthesis:** geth and quarians both live on Rannoch, and the krogan are cured under Wrex. A conflict must come from the ending, not from an unhealed war wound.
 - **Rewritten heretics:** Shepard once changed minds without their consent. This matters most in Synthesis.
 - **Benefactor:** Ryder knows that this person exists, not who it is.
@@ -79,7 +79,7 @@ The form found no direct conflicts. Two points deserve a check in the games:
 ## Migration plan and unresolved questions
 
 1. The maintainer confirms or changes the 12 delegated answers.
-2. Check the two points above in the games.
+2. Decide how long Shepard lives after Destroy. The outlines assume a natural human lifespan, so he is not alive in the era of Continuum.
 3. After PR #7 is on main, map the choices to its world-state dimensions and extend the checker to this file.
 4. Add source records for asari and krogan lifespans before any living witness of the war appears.
 
