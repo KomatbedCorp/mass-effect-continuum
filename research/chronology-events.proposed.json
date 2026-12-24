@@ -1,0 +1,343 @@
+[
+  {
+    "id": "EVT-CHRONO-COUNCIL",
+    "title": "Initial Citadel Council formation",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-COUNCIL"
+    ],
+    "depends_on": [],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-TUCHANKA-NUCLEAR",
+    "title": "Tuchanka catastrophe (circa 1900 BCE)",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-TUCHANKA-NUCLEAR"
+    ],
+    "depends_on": [],
+    "conditions": {},
+    "date_label": "c. 1900 BCE",
+    "date_precision": "approximate; BCE unsupported by current validator"
+  },
+  {
+    "id": "EVT-CHRONO-KROGAN-UPLIFT",
+    "title": "Salarian uplift during Rachni Wars",
+    "start_year": 80,
+    "end_year": 80,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-KROGAN-UPLIFT"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-TUCHANKA-NUCLEAR"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-GENOPHAGE",
+    "title": "Rebellions end through genophage deployment",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-GENOPHAGE-HISTORY"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-KROGAN-UPLIFT"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-GETH-CONFLICT",
+    "title": "Quarian-geth historical conflict (about three centuries before trilogy)",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-GETH-CONFLICT"
+    ],
+    "depends_on": [],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-MARS",
+    "title": "Human discovery of Prothean ruins on Mars",
+    "start_year": 2148,
+    "end_year": 2148,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-MARS-2148"
+    ],
+    "depends_on": [],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-CHARON",
+    "title": "Charon relay discovery and Systems Alliance formation",
+    "start_year": 2149,
+    "end_year": 2149,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-CHARON-2149"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-MARS"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-FIRST-CONTACT",
+    "title": "Human-turian First Contact War",
+    "start_year": 2157,
+    "end_year": 2157,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-FIRST-CONTACT-2157"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-CHARON"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-EMBASSY",
+    "title": "Human embassy established at Citadel",
+    "start_year": 2165,
+    "end_year": 2165,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-EMBASSY-2165"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-FIRST-CONTACT"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-ME1",
+    "title": "Sovereign and Citadel crisis",
+    "start_year": 2183,
+    "end_year": 2183,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-TRILOGY-2183"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-EMBASSY"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-ME2",
+    "title": "Shepard revived and Collector conflict",
+    "start_year": 2185,
+    "end_year": 2185,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-TRILOGY-2185"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ME1"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-ME3",
+    "title": "Reaper invasion and Crucible decision",
+    "start_year": 2186,
+    "end_year": 2186,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-TRILOGY-2186"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ME2"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-ME3-DESTROY",
+    "title": "ME3 outcome: destroy",
+    "start_year": 2186,
+    "end_year": 2186,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-ME3-DESTROY-REAPERS"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ME3"
+    ],
+    "conditions": {
+      "me3_ending": "destroy"
+    }
+  },
+  {
+    "id": "EVT-CHRONO-ME3-CONTROL",
+    "title": "ME3 outcome: control",
+    "start_year": 2186,
+    "end_year": 2186,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-ME3-CONTROL"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ME3"
+    ],
+    "conditions": {
+      "me3_ending": "control"
+    }
+  },
+  {
+    "id": "EVT-CHRONO-ME3-SYNTHESIS",
+    "title": "ME3 outcome: synthesis",
+    "start_year": 2186,
+    "end_year": 2186,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-ME3-SYNTHESIS"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ME3"
+    ],
+    "conditions": {
+      "me3_ending": "synthesis"
+    }
+  },
+  {
+    "id": "EVT-CHRONO-ME3-REFUSAL",
+    "title": "ME3 outcome: refusal",
+    "start_year": 2186,
+    "end_year": 2186,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-ME3-REFUSAL"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ME3"
+    ],
+    "conditions": {
+      "me3_ending": "refusal"
+    }
+  },
+  {
+    "id": "EVT-CHRONO-ANGARA-SEEDING",
+    "title": "Jardaan seed angara (codex: circa 1600 BCE)",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-ANGARA-SEEDING"
+    ],
+    "depends_on": [],
+    "conditions": {},
+    "date_label": "c. 1600 BCE; guide discrepancy",
+    "date_precision": "approximate and pending reconciliation"
+  },
+  {
+    "id": "EVT-CHRONO-SCOURGE",
+    "title": "Scourge disrupts Heleus and Jardaan activity",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-SCOURGE"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ANGARA-SEEDING"
+    ],
+    "conditions": {},
+    "date_label": "c. 2400 CE codex; 2450–2600 guide",
+    "date_precision": "conflicting sources"
+  },
+  {
+    "id": "EVT-CHRONO-ANGARA-RECOVERY",
+    "title": "Angara restore interworld contact",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-ANGARA-RECOVERY"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-SCOURGE"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-KETT-ARRIVAL",
+    "title": "Kett expedition arrives in Heleus",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-KETT-ARRIVAL"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ANGARA-RECOVERY"
+    ],
+    "conditions": {},
+    "date_label": "roughly 70–75 years before 2819"
+  },
+  {
+    "id": "EVT-CHRONO-HYPERION",
+    "title": "Hyperion arrival in Heleus",
+    "start_year": 2819,
+    "end_year": 2819,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-MEA-2819"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-KETT-ARRIVAL"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-RYDER",
+    "title": "Ryder succession as Pathfinder",
+    "start_year": 2819,
+    "end_year": 2819,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-RYDER-SUCCESSION"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-HYPERION"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-ANGARA-CONTACT",
+    "title": "Initiative contact and cooperation with angara",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-ANGARA-CONTACT"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-RYDER"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-CHRONO-MERIDIAN",
+    "title": "Archon defeated and Port Meridian established",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-CHRONO-MERIDIAN-OUTCOME"
+    ],
+    "depends_on": [
+      "EVT-CHRONO-ANGARA-CONTACT"
+    ],
+    "conditions": {}
+  }
+]

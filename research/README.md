@@ -8,6 +8,7 @@ This is a research index, not an alleged leaked script. Evidence is classified i
 - **Mass Effect: Andromeda and Annihilation:** record Ryder's decisions, the Keelah Si’yah expedition, the Benefactor and unresolved arcs; distinguish novel's story from the arrival warning. Read legal copies before asserting detailed plot.
 - **N7 Day 2020–2025:** separate official observations from fan interpretations. The year inside a code is not necessarily a scene date.
 - **Mass Effect: Universe reporting:** preserve provenance of claims; publications repeating Dantics are not independent sources. Developer comments describe a work in progress, not the final story.
+- **Chronology:** [Two-galaxy chronology and communication constraints](two-galaxy-chronology.md) · [Polski](two-galaxy-chronology.pl.md) — proposed anchors and integration supplement.
 - **Fan interpretations:** record alternatives and disconfirming evidence; no invented sources or guaranteed probabilities.
 
 ## Starting evidence

@@ -9,6 +9,150 @@
     "notes": "Official community manager publication of transmission text."
   },
   {
+    "id": "SRC-CHRONO-ASARI-HISTORY",
+    "title": "MEA codex: Asari History",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/asari-history",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-TUCHANKA",
+    "title": "ME3 codex: Tuchanka",
+    "url": "https://masseffectdb.wiki/mass-effect-3/codex/primary/planets-and-locations/tuchanka",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-KROGAN-REBELLIONS",
+    "title": "ME1 codex: Krogan Rebellions",
+    "url": "https://masseffectdb.wiki/mass-effect/codex/secondary/aliens-non-council-races/krogan-krogan-rebellions",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-GETH",
+    "title": "ME3 codex: Geth",
+    "url": "https://masseffectdb.wiki/mass-effect-3/codex/primary/aliens-non-council-races/geth",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-HUMAN-TIMELINE",
+    "title": "ME1 codex: Humanity timeline",
+    "url": "https://www.gamebanshee.com/cgi-bin/search/banshee_search.pl?_cgifunction=search&_layout=masseffect_codex_Page&masseffect_codex.id=73",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-FIRST-CONTACT",
+    "title": "ME1 codex: First Contact War",
+    "url": "https://masseffectdb.wiki/mass-effect/codex/primary/humanity-and-the-systems-alliance/first-contact-war",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-ANGARA",
+    "title": "MEA codex: Angara History",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/angara-history",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Later entry dates Jardaan seeding circa 1600 BCE; initial account dates Scourge circa 2400 CE. Verify transcription and reconciliation with Prima."
+  },
+  {
+    "id": "SRC-CHRONO-JARDAAN",
+    "title": "MEA codex: Remnant Creators",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/remnant-creators",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-KETT",
+    "title": "MEA codex: Kett",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/kett",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Approximate 70 years since expedition arrival; compare Angara History's 75 years."
+  },
+  {
+    "id": "SRC-CHRONO-MERIDIAN",
+    "title": "MEA codex: Meridian",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/meridian-planets-and-locations",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-MEA-SUMMARY",
+    "title": "Mass Effect: Andromeda published game story summary",
+    "url": "https://en.wikipedia.org/wiki/Mass_Effect%3A_Andromeda",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Secondary plot locator; use for 2819 opening and broad chronology, not primary verification."
+  },
+  {
+    "id": "SRC-CHRONO-NEXUS-NOVEL",
+    "title": "Titan Books: Nexus Uprising catalogue",
+    "url": "https://titanbooks.com/8747-mass-effect-nexus-uprising/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "official public description",
+    "notes": "Official novel listing only; not full narrative."
+  },
+  {
+    "id": "SRC-CHRONO-FTL-DRIVE",
+    "title": "MEA codex: Technology FTL Drive",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/technology-ftl-drive",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-COMM-BUOYS",
+    "title": "ME1 codex: Communications",
+    "url": "https://masseffectdb.wiki/mass-effect/codex/secondary/technology/communications",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-QEC",
+    "title": "ME2 codex: Quantum Entanglement Communicators",
+    "url": "https://masseffectdb.wiki/mass-effect-2/codex/secondary/technology/communications-quantum-entanglement-communicators-qec",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
+    "id": "SRC-CHRONO-HELEUS-COMMS",
+    "title": "MEA codex: Communications and QEC",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/communications-and-qec",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public text / secondary game content",
+    "notes": "Published game content via third-party codex transcription; verify owned game."
+  },
+  {
     "id": "SRC-N7-2025",
     "title": "N7 Day 2025 Krogan Civil War Page",
     "url": "https://www.ea.com/games/mass-effect/411826207",

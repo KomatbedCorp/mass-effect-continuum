@@ -11,6 +11,255 @@
     "uncertainty": "Sender and actual year of transmission unresolved."
   },
   {
+    "id": "CLM-CHRONO-COUNCIL",
+    "statement": "Asari and salarian contact at the Citadel preceded formation of the Council.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-ASARI-HISTORY"
+    ],
+    "conditions": {},
+    "uncertainty": "Exact foundation year not established by this cited entry."
+  },
+  {
+    "id": "CLM-CHRONO-TUCHANKA-NUCLEAR",
+    "statement": "The Tuchanka codex places the krogan nuclear catastrophe around 1900 BCE.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-TUCHANKA"
+    ],
+    "conditions": {},
+    "uncertainty": "Approximate BCE date; current timeline schema cannot encode negative years."
+  },
+  {
+    "id": "CLM-CHRONO-KROGAN-UPLIFT",
+    "statement": "The salarians uplifted krogan in 80 CE during the Rachni Wars.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-TUCHANKA"
+    ],
+    "conditions": {},
+    "uncertainty": "Codex year; not full war chronology."
+  },
+  {
+    "id": "CLM-CHRONO-GENOPHAGE-HISTORY",
+    "statement": "After the Rachni Wars, krogan expansion and conflict with Council powers culminated in the genophage ending the Rebellions.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-KROGAN-REBELLIONS",
+      "SRC-CHRONO-TUCHANKA"
+    ],
+    "conditions": {},
+    "uncertainty": "Dates of the war and deployment are not established by this passage."
+  },
+  {
+    "id": "CLM-CHRONO-GETH-CONFLICT",
+    "statement": "Quarian-created geth developed autonomous intelligence and defeated the quarians in a conflict roughly three centuries before the trilogy.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-GETH"
+    ],
+    "conditions": {},
+    "uncertainty": "Relative timeframe only; no exact Morning War year assigned."
+  },
+  {
+    "id": "CLM-CHRONO-MARS-2148",
+    "statement": "Human explorers discovered Prothean ruins on Mars in 2148.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-HUMAN-TIMELINE"
+    ],
+    "conditions": {},
+    "uncertainty": "Source is a publicly accessible transcription/summary, not a new game replay."
+  },
+  {
+    "id": "CLM-CHRONO-CHARON-2149",
+    "statement": "In 2149 humans discovered the Charon relay using translated Prothean data and founded the Systems Alliance.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-HUMAN-TIMELINE"
+    ],
+    "conditions": {},
+    "uncertainty": "Source is a publicly accessible transcription/summary, not a new game replay."
+  },
+  {
+    "id": "CLM-CHRONO-FIRST-CONTACT-2157",
+    "statement": "First Contact War between turians and humans occurred in 2157 and ended through Council intervention.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-FIRST-CONTACT",
+      "SRC-CHRONO-HUMAN-TIMELINE"
+    ],
+    "conditions": {},
+    "uncertainty": "Source is a publicly accessible transcription/summary, not a new game replay."
+  },
+  {
+    "id": "CLM-CHRONO-EMBASSY-2165",
+    "statement": "Humans established an embassy on the Citadel in 2165.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-HUMAN-TIMELINE"
+    ],
+    "conditions": {},
+    "uncertainty": "Source is a publicly accessible transcription/summary, not a new game replay."
+  },
+  {
+    "id": "CLM-CHRONO-ANGARA-SEEDING",
+    "statement": "A later Angara History codex entry dates Jardaan creation and seeding of angara to circa 1600 BCE.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-ANGARA",
+      "SRC-CHRONO-JARDAAN"
+    ],
+    "conditions": {},
+    "uncertainty": "Guide chronology differs or may describe later activity; verify in owned game. BCE cannot be stored as integer in current timeline schema."
+  },
+  {
+    "id": "CLM-CHRONO-SCOURGE",
+    "statement": "Angara History dates the Scourge to approximately 2400 CE; Remnant Creators reports a weapon disrupting Jardaan work and their departure.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-ANGARA",
+      "SRC-CHRONO-JARDAAN"
+    ],
+    "conditions": {},
+    "uncertainty": "Prima guide places Scourge within 2450–2600; unresolved discrepancy or different period description. No fixed event year adopted."
+  },
+  {
+    "id": "CLM-CHRONO-ANGARA-RECOVERY",
+    "statement": "Following the Scourge, angaran communities underwent a century-scale decline, then restored spaceflight and contact between worlds.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-ANGARA"
+    ],
+    "conditions": {},
+    "uncertainty": "Start/end dates uncertain; no exact boundaries."
+  },
+  {
+    "id": "CLM-CHRONO-KETT-ARRIVAL",
+    "statement": "The codex describes kett involvement in Heleus roughly 70–75 years before the Initiative arrived.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-KETT",
+      "SRC-CHRONO-ANGARA"
+    ],
+    "conditions": {},
+    "uncertainty": "Accounts approximate; 2749 in guide is compatible with roughly 70 years before 2819, not exact from codex."
+  },
+  {
+    "id": "CLM-CHRONO-MEA-2819",
+    "statement": "The Hyperion reaches Heleus in 2819 after its long outbound voyage.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-MEA-SUMMARY"
+    ],
+    "conditions": {},
+    "uncertainty": "Date of opening, not necessarily every optional mission or final postgame event."
+  },
+  {
+    "id": "CLM-CHRONO-RYDER-SUCCESSION",
+    "statement": "At the beginning of MEA, Alec dies and the younger Ryder takes his place as Pathfinder.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-MEA-SUMMARY"
+    ],
+    "conditions": {},
+    "uncertainty": "Player selects sibling; exact details require game scene verification."
+  },
+  {
+    "id": "CLM-CHRONO-ANGARA-CONTACT",
+    "statement": "The Initiative finds an existing angaran resistance and develops relations with the angara.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-ANGARA",
+      "SRC-CHRONO-MEA-SUMMARY"
+    ],
+    "conditions": {},
+    "uncertainty": "The locals have their own political histories; no unified future allegiance assumed."
+  },
+  {
+    "id": "CLM-CHRONO-MERIDIAN-OUTCOME",
+    "statement": "At the conclusion of MEA the protagonists defeat the Archon and Hyperion becomes the site of a settlement inside Meridian.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-MERIDIAN",
+      "SRC-CHRONO-MEA-SUMMARY"
+    ],
+    "conditions": {},
+    "uncertainty": "No exact conclusion year or claim that all kett were defeated."
+  },
+  {
+    "id": "CLM-CHRONO-NEXUS-NOVEL",
+    "statement": "Nexus Uprising is an official companion novel that sets up the game's story.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-NEXUS-NOVEL"
+    ],
+    "conditions": {},
+    "uncertainty": "Publisher description only; full novel not audited."
+  },
+  {
+    "id": "CLM-CHRONO-FTL-DRIVE",
+    "statement": "Initiative FTL drives are adapted for extended voyages and mitigation of accumulated static charge.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-FTL-DRIVE"
+    ],
+    "conditions": {},
+    "uncertainty": "Does not establish a faster return voyage or direct mass relay route."
+  },
+  {
+    "id": "CLM-CHRONO-BUOY-NETWORK",
+    "statement": "Conventional near-real-time communication depends on interconnected comm buoys; interrupted networks require alternative delivery.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-COMM-BUOYS"
+    ],
+    "conditions": {},
+    "uncertainty": "Not a confirmed intergalactic network."
+  },
+  {
+    "id": "CLM-CHRONO-QEC-LIMIT",
+    "statement": "Within fictional Mass Effect technology, QEC permits instantaneous point-to-point messaging across distance using paired components, with limited bandwidth.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-QEC"
+    ],
+    "conditions": {},
+    "uncertainty": "Both linked endpoints must exist and function; ability to transmit information does not permit material transport. Not real-world quantum communication."
+  },
+  {
+    "id": "CLM-CHRONO-HELEUS-COMMS",
+    "statement": "In Heleus, QEC resources are limited and the Scourge obstructs building comm infrastructure; ship-carried messages supplement it.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-CHRONO-HELEUS-COMMS"
+    ],
+    "conditions": {},
+    "uncertainty": "No confirmed live endpoint in the Milky Way at the story date."
+  },
+  {
     "id": "CLM-CIVIL-WAR",
     "statement": "The official 2025 artwork depicts a Krogan civil war.",
     "kind": "O",
