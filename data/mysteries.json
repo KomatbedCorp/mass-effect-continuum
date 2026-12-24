@@ -1,0 +1,13 @@
+[
+  {
+    "id": "MYS-BENEFACTOR",
+    "title": "The Benefactor of the Andromeda Initiative",
+    "setup_claim_ids": [
+      "CLM-BENEFACTOR"
+    ],
+    "clue_claim_ids": [],
+    "payoff_event_id": null,
+    "status": "proposed",
+    "conditions": {}
+  }
+]

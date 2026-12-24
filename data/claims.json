@@ -1,0 +1,57 @@
+[
+  {
+    "id": "CLM-DISTRESS",
+    "statement": "The 2023 teaser transmission references a distress signal from Andromeda.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2023"
+    ],
+    "conditions": {},
+    "uncertainty": "Sender and actual year of transmission unresolved."
+  },
+  {
+    "id": "CLM-CIVIL-WAR",
+    "statement": "The official 2025 artwork depicts a Krogan civil war.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2025"
+    ],
+    "conditions": {},
+    "uncertainty": "Date, sides and cause unresolved."
+  },
+  {
+    "id": "CLM-ARK",
+    "statement": "BioWare announced Annihilation as an official tie-in about the Quarian ark Keelah Si’yah.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ANNIHILATION"
+    ],
+    "conditions": {},
+    "uncertainty": "Primary novel still needs full audit."
+  },
+  {
+    "id": "CLM-BENEFACTOR",
+    "statement": "Valente indicated the team had an answer for the Benefactor's identity.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-VALENTE-AMA"
+    ],
+    "conditions": {},
+    "uncertainty": "No publicly confirmed identity."
+  },
+  {
+    "id": "CLM-COLD-WAR",
+    "statement": "Dantics reportedly described a galactic cold war and three major blocs.",
+    "kind": "R",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-DANTICS-REPORT"
+    ],
+    "conditions": {},
+    "uncertainty": "Development plan, not verified canonical event."
+  }
+]

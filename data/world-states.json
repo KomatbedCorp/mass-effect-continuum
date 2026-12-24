@@ -1,0 +1,36 @@
+{
+  "me3_ending": [
+    "destroy",
+    "control",
+    "synthesis",
+    "refusal",
+    "unknown"
+  ],
+  "genophage": [
+    "cured",
+    "sabotaged",
+    "unknown"
+  ],
+  "rannoch": [
+    "peace",
+    "geth",
+    "quarian",
+    "unknown"
+  ],
+  "shepard_fate": [
+    "dead",
+    "survived",
+    "unknown"
+  ],
+  "mea_primus_deal": [
+    "accepted",
+    "refused",
+    "unknown"
+  ],
+  "mea_voeld_ai": [
+    "destroyed",
+    "nexus",
+    "angara",
+    "unknown"
+  ]
+}
