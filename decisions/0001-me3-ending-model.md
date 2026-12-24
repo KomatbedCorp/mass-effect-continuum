@@ -85,7 +85,7 @@ The draft had recommended Model B with Destroy, mainly because one history is ea
 
 1. **Three versions:** Destroy, Control and Synthesis. Each has its own causes, central conflict and complete ending. None is presented as the true one.
 2. **Refusal stays outside the three.** No surviving current-cycle civilization is established, so it could at most become a separate short text about the later cycle.
-3. **One declared history per version.** Each version fixes one Rannoch outcome, one genophage outcome and one Shepard fate. This gives three histories to maintain instead of 18 combinations. The specific outcomes need their own decision.
+3. **One history shared by all versions.** The maintainer later chose a single set of game choices, recorded in [ADR-0002](0002-shared-game-canon.md). Only the ending differs, so there is one background to maintain instead of 18 combinations.
 4. **Shared questions, not shared events.** All versions ask who has the right to secure peace, and at what price. An event may recur only if each version gives it its own cause.
 5. **One version at a time.** Outline all three briefly, then finish one before drafting the next, so that a complete story exists early.
 
@@ -111,9 +111,9 @@ These are starting points for discussion (F), not approved plots.
 ## Consequences by world-state (ME3/MEA)
 
 - **`me3_ending`:** Continuum records use `destroy`, `control` or `synthesis`. Records about `refusal` stay, since they describe the games.
-- **`rannoch`:** one outcome per version, still open. Whatever is chosen, surviving geth are lost in Destroy.
-- **`genophage` and Tuchanka leadership:** one outcome per version, still open.
-- **`shepard_fate`:** biological Shepard is dead in Control and Synthesis. In Destroy it is open; the breathing scene is not proof of recovery.
+- **`rannoch`:** peace in all versions (ADR-0002). The surviving geth are then lost in Destroy.
+- **`genophage` and Tuchanka leadership:** cured under Wrex in all versions (ADR-0002).
+- **`shepard_fate`:** biological Shepard is dead in Control and Synthesis. ADR-0002 makes the same choice for Destroy.
 - **Relays:** Reapers can help rebuild in Control and Synthesis. In Destroy the work needs other resources and probably more time.
 - **Andromeda:** no effect of the Crucible is assumed there. Ryder's choices remain open.
 
@@ -127,7 +127,7 @@ These are starting points for discussion (F), not approved plots.
 
 1. The maintainer confirms or changes the proposed scope, including the place of Refusal.
 2. PRs #5, #7 and #9 are reviewed, so that the evidence cited here is on main before this ADR becomes `accepted`.
-3. A follow-up decision sets the Rannoch, genophage and Shepard outcomes for each version, and the era. A proposal is in [ADR-0002](0002-version-world-states.md).
+3. The maintainer confirms the delegated answers and the era in [ADR-0002](0002-shared-game-canon.md).
 4. The maintainer reviews the [proposed outlines](../story/outlines.md), followed by the choice of which to write first.
 5. A later change of model requires a superseding ADR.
 

@@ -1,14 +1,14 @@
 # „Continuum” — trzy zarysy fabuły
 
-[English](outlines.md) · [ADR-0001: osobne wersje](../decisions/0001-me3-ending-model.pl.md) · [ADR-0002: historie wyjściowe](../decisions/0002-version-world-states.pl.md)
+[English](outlines.md) · [ADR-0001: osobne wersje](../decisions/0001-me3-ending-model.pl.md) · [ADR-0002: wspólny kanon](../decisions/0002-shared-game-canon.pl.md)
 
 **Status: propozycja, niezatwierdzona. Pełne spoilery tych historii i trylogii.** Wszystko, co wykracza poza wydane gry, jest oryginalną twórczością fanowską (F), a nie przeciekiem ani rekonstrukcją anulowanej gry. Postacie opisuję przez role, a imiona dostaną później.
 
-Wszystkie trzy wersje pytają, kto ma prawo pilnować pokoju i za jaką cenę. Każda odpowiada inną fabułą.
+Wszystkie trzy wersje wyrastają z tych samych decyzji z gier: pokoju na Rannoch, wyleczonego genofagium i śmierci Sheparda. Różni je tylko finał ME3. Wszystkie pytają, kto ma prawo pilnować pokoju i za jaką cenę. Każda odpowiada inną fabułą.
 
 ## Zniszczenie: cena zwycięstwa
 
-**Świat.** Żniwiarzy nie ma. Nie ma też EDI ani gethów, którzy krótko wcześniej zawarli pokój z quarianami. Światy powoli odzyskują łączność w miarę naprawy przekaźników. Na Rannoch quarianie nadal żyją wśród systemów, które zostały po gethach.
+**Świat.** Żniwiarzy nie ma. Nie ma też EDI ani gethów, które krótko wcześniej zawarły pokój z quarianami. Legion oddał za ten pokój życie. Światy powoli odzyskują łączność w miarę naprawy przekaźników. Na Rannoch quarianie nadal żyją wśród systemów, które zostały po gethach.
 
 **Bohaterka.** Quariańska archiwistka, która opiekuje się milczącym ośrodkiem gethów jak miejscem pamięci. Chce, by mówiono prawdę o zmarłych, ale unika polityki żywych.
 
@@ -24,35 +24,35 @@ Wszystkie trzy wersje pytają, kto ma prawo pilnować pokoju i za jaką cenę. K
 
 ## Kontrola: milczenie strażnika
 
-**Świat.** Żniwiarze, którymi kieruje inteligencja wywodząca się z Sheparda, powstrzymują wielkie wojny. Quarianie i gethy dzielą Rannoch. Kroganie wiedzą, że lek nie zadziałał; oficjalna historia mówi o błędzie technicznym.
+**Świat.** Żniwiarze, którymi kieruje inteligencja wywodząca się z Sheparda, powstrzymują wielkie wojny. Quarianie i gethy dzielą Rannoch. Kroganie są wyleczeni i jest ich coraz więcej, ale ich nowe kolonie upadają jedna po drugiej. Wszyscy mówią o pechu.
 
-**Bohaterka.** Krogańska lekarka i historyczka klanu. Całe życie pomagała rodzinom przejść przez straty, o których sądziła, że nikt ich nie zaplanował.
+**Bohaterka.** Krogańska lekarka i historyczka klanu. Wyrosła na opowieści o leku, za który Mordin Solus oddał życie. W jednej z upadłych kolonii straciła dziecko.
 
-**Strona przeciwna.** Strażnik. Chce zapobiec masowej śmierci. Ma Żniwiarzy i autorytet. Ma też ograniczenia: nie może być wszędzie, nie kontroluje umysłów i obiecał, że nigdy nie strzeli pierwszy. Przeciw niemu staje krogański dowódca, który chce otwartej wojny z winnymi genofagium. Obaj mają swoje racje.
+**Strona przeciwna.** Strażnik. Chce zapobiec masowej śmierci. Ma Żniwiarzy i autorytet. Ma też ograniczenia: nie może być wszędzie, nie kontroluje umysłów i obiecał, że nigdy nie strzeli pierwszy. Przeciw niemu staje krogański dowódca, który chce otwartej wojny o miejsce do życia. Obaj mają swoje racje.
 
-1. **Początek.** Klany krogan są o krok od wojny domowej o to, czy uznawać porządek strażnika. Lecząc rannych, lekarka dostaje stare nagranie: Mordin Solus zeznaje, że lek sabotowano za jego wiedzą.
-2. **Narastanie.** Szuka dowodów razem z gethem mediatorem, którego lud wie, co znaczy żyć pod silniejszą wolą. Trop pokazuje, że ktoś od stuleci usuwa ślady.
-3. **Zwrot.** Strażnik się przyznaje. Nosi pamięć o decyzji Sheparda i ukrył prawdę, bo spodziewał się wojny. Ma też dane potrzebne do stworzenia prawdziwego leku.
-4. **Kulminacja.** Dowódca poznaje prawdę i prowadzi flotę na świat salarian. Strażnik mógłby go zatrzymać, łamiąc obietnicę. Lekarka żąda czegoś innego: publicznego zeznania, danych o leku i końca jego rządów.
-5. **Finał.** Strażnik zeznaje, a część floty zawraca. Reszta atakuje i w bitwie, której mógł zapobiec, giną ludzie, salarianie i kroganie. Strażnik oddaje lek, a potem niszczy Żniwiarzy i siebie na warunkach uzgodnionych z ludami, których pilnował. Pokój jest odtąd ich własnym zadaniem.
+1. **Początek.** Klany są o krok od wojny domowej o to, czy uznawać porządek strażnika. Badając ofiary ostatniej kolonii, lekarka odkrywa, że ktoś zmienił pomiary, na których polegali osadnicy.
+2. **Narastanie.** Porównuje je ze starymi pomiarami gethów. Pomaga jej geth mediator, którego lud wie, co znaczy żyć pod silniejszą wolą. Te same fałszerstwa powtarzają się w kolejnych koloniach od stuleci.
+3. **Zwrot.** Strażnik się przyznaje. Bał się, że rosnąca liczba krogan skończy się powtórką dawnych Rebelii, więc odciągał ich od dobrych światów. Nosi pamięć o tym, jak Shepard postanowił ich wyleczyć, i po cichu cofnął część tej decyzji. Nie chciał, żeby ktokolwiek zginął.
+4. **Kulminacja.** Dowódca poznaje prawdę i prowadzi flotę na jeden ze światów Rady. Strażnik mógłby go zatrzymać, łamiąc obietnicę. Lekarka odtwarza mu nagranie Ashley Williams, która kochała Johna Sheparda i mówi, że ufał ludziom także wtedy, gdy ponosili skutki własnych wyborów. Żąda publicznego zeznania, prawdziwych pomiarów i końca jego rządów.
+5. **Finał.** Strażnik zeznaje, a część floty zawraca. Reszta atakuje i w bitwie, której mógł zapobiec, są ofiary po obu stronach. Strażnik oddaje dane, a potem niszczy Żniwiarzy i siebie na warunkach uzgodnionych z ludami, których pilnował. Kroganie dostają nowe światy. Pokój jest odtąd wspólnym zadaniem wszystkich.
 
 **Odpowiedź.** Ochrona bez prawdy i bez prawa do odmowy nie jest pokojem.
 
 ## Synteza: nieprzemienieni
 
-**Świat.** Życie organiczne i syntetyczne zostało zmienione, a Żniwiarze pomagają jako archiwiści i budowniczowie. Definicja robocza: wszyscy bezpośrednio odbierają sygnały syntetyczne, ale pozostają osobami, które mogą się nie zgadzać, mieć tajemnice i kłamać. Rannoch należy do gethów. W Drodze Mlecznej zostało niewielu quarian.
+**Świat.** Życie organiczne i syntetyczne zostało zmienione, a Żniwiarze pomagają jako archiwiści i budowniczowie. Definicja robocza: wszyscy bezpośrednio odbierają sygnały syntetyczne, ale pozostają osobami, które mogą się nie zgadzać, mieć tajemnice i kłamać. Quarianie i gethy dzielą Rannoch, a ich pokój uchodzi za dowód, że przemiana była słuszna.
 
-**Bohaterka.** Tłumaczka z małej quariańskiej diaspory, która pracuje z gethami. Nigdy nie spotkała nikogo nieprzemienionego i rzadko mówi, co myśli o zwycięstwie gethów.
+**Bohaterka.** Quariańska tłumaczka z Rannoch, która nigdy nie spotkała nikogo nieprzemienionego. Jej najbliższym współpracownikiem jest geth.
 
 **Strona przeciwna.** Osoba kierująca instytutem badającym przemianę. Szczerze wierzy, że zakończyła ona najstarszą wojnę w dziejach. Instytut ma jedyny komunikator połączony z Andromedą. Urządzenie przesyła mało danych, a druga strona musiałaby sama zbudować to, co zostanie opisane.
 
 1. **Początek.** Przychodzi wiadomość od potomków pasażerów arki quarian w Andromedzie, gdzie, o ile wiadomo, przemiana nie dotarła. Pytają, co się stało z ich ludem.
-2. **Narastanie.** Instytut przygotowuje kojącą odpowiedź. Tłumaczka odkrywa, że pominięto w niej Wędrowną Flotę, a dołączono plany „medycznego” urządzenia, które rozpoczęłoby przemianę bez uprzedzenia.
-3. **Zwrot.** Gethy są podzielone. Część boi się, że prawda przyniesie nienawiść. Inni oddają tłumaczce własny zapis bitwy, razem z tym, co mogli zrobić inaczej.
-4. **Kulminacja.** Instytut zaczyna wysyłać plany. Tłumaczka i gethy, które się temu sprzeciwiają, przejmują łącze. Zanim uszkodzone urządzenie przestanie działać, mogą wysłać tylko jedną pełną wiadomość.
-5. **Finał.** Wysyłają prawdę o flocie i przemianie oraz ostrzeżenie, by nie budować urządzenia. Przychodzi krótka odpowiedź: quarianie z Andromedy chcą pozostać tacy, jacy są, i kończą kontakt. Łącze milknie. Gethy otwierają Rannoch dla diaspory i nie proszą o wybaczenie. Tłumaczka jako pierwsza decyduje, czy tam zamieszkać.
+2. **Narastanie.** Instytut przygotowuje kojącą odpowiedź. Tłumaczka odkrywa, że pominięto w niej tych, którzy przemiany nie chcieli, a dołączono plany „medycznego” urządzenia, które rozpoczęłoby ją bez uprzedzenia.
+3. **Zwrot.** Geth, z którym pracuje, wyznaje, że jego programy pochodzą od heretyków przeprogramowanych przez Sheparda przed wojną. Zgadzają się z resztą gethów, bo tak ich zmieniono, i nie wiedzą, czy sami by to wybrali. Oddaje jej zapis tego, co im zrobiono.
+4. **Kulminacja.** Instytut zaczyna wysyłać plany. Tłumaczka i dawni heretycy przejmują łącze. Zanim uszkodzone urządzenie przestanie działać, mogą wysłać tylko jedną pełną wiadomość.
+5. **Finał.** Wysyłają prawdę o pokoju, przemianie i heretykach oraz ostrzeżenie, by nie budować urządzenia. Przychodzi krótka odpowiedź: quarianie z Andromedy chcą pozostać tacy, jacy są, i kończą kontakt. Łącze milknie. Na Rannoch dawni heretycy zdobywają prawo do życia osobno. Przez ten wybór tłumaczka traci najbliższego współpracownika, a mimo to go broni.
 
-**Odpowiedź.** Dar, który ukrywa swoją naturę, nie jest darem, a zgoda obejmuje też prawo do odmowy.
+**Odpowiedź.** Dobry skutek nie zastępuje zgody, a zgoda obejmuje też prawo do odmowy.
 
 ## Co trzeba sprawdzić
 
@@ -60,8 +60,10 @@ Wszystkie trzy wersje pytają, kto ma prawo pilnować pokoju i za jaką cenę. K
 |---|---|
 | Na ile i przez kogo skutki Tygla mogły zostać później rozpoznane | Zniszczenie |
 | Czy inteligencja zachowuje wspomnienia Sheparda. Gry nie rozstrzygają ciągłości świadomości. | Kontrola |
-| Jak przetrwało zeznanie Mordina i dlaczego wychodzi na jaw właśnie teraz | Kontrola |
+| Jak fałszowanie pomiarów pozostało tajemnicą przez stulecia i dlaczego nie wykryły go niezależne badania | Kontrola |
+| Dlaczego nagranie Ashley przetrwało i kto je przechował | Kontrola |
 | Skąd sparowany komunikator w obu galaktykach. Nie potwierdza go żadne opublikowane źródło, więc jest wymyślony. | Synteza |
+| Czy po pokoju i przemianie dało się jeszcze odróżnić dawnych heretyków od reszty gethów | Synteza |
 | Czy arka quarian przetrwa „The Last Ark” | Synteza |
 | Taki opis przemiany, który nie przeczy Extended Cut | Synteza |
 
@@ -71,9 +73,9 @@ Najpierw **Kontrola**. Ma najmocniejszą stronę przeciwną, bezpośrednio wią�
 
 ## Ręczna kontrola ciągłości
 
-- **Kanon i dowody:** wstępnie; historie wyjściowe wynikają z ADR-0002 i wymagają sprawdzenia w grach.
+- **Kanon i dowody:** wstępnie; wspólna historia wynika z ADR-0002; dwie jej kwestie trzeba jeszcze sprawdzić w grach.
 - **Chronologia i odległości:** wstępnie; wszystkie wersje dzieją się po Andromedzie, bez dokładnego roku. Nie zakładam podróży między galaktykami.
-- **Postacie:** PASS dla zarysów; żadna postać z trylogii nie wraca żywa. Mordin pojawia się tylko w nagraniu.
+- **Postacie:** PASS dla zarysów; żadna postać z trylogii nie wraca żywa. Ashley Williams pojawia się tylko w nagraniu.
 - **Przyczynowość:** wstępnie; każda strona przeciwna ma cel, środki i ograniczenia, a otwarte kwestie są wymienione wyżej.
 - **Stan świata:** PASS; każdy zarys należy do jednego zakończenia i nie ocenia pozostałych.
 - **Tajemnice:** PASS; Dobroczyńca się nie pojawia i nie zostaje zidentyfikowany.

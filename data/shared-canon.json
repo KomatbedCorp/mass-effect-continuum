@@ -1,0 +1,644 @@
+{
+  "status": "proposed",
+  "decision": "ADR-0002",
+  "date": "2026-12-24",
+  "kind": "F",
+  "notes": "Choices from the games shared by all Continuum versions. decided_by \"maintainer\" comes from the maintainer's form answers; \"proposal\" fills a question the maintainer delegated. The ME3 ending is deliberately absent.",
+  "choices": [
+    {
+      "id": "shepard_gender",
+      "value": "m",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "shepard_name",
+      "value": "John",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "shepard_origin",
+      "value": "earthborn",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "shepard_profile",
+      "value": "hero",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "shepard_class",
+      "value": "engineer",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "shepard_morality",
+      "value": "mostly_paragon",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_virmire",
+      "value": "ashley",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_wrex",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_wrex_armor",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_rachni",
+      "value": "spared",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_council",
+      "value": "saved",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_councilor",
+      "value": "anderson",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_romance",
+      "value": "ashley",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_garrus",
+      "value": "renegade",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_feros",
+      "value": "saved",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_shiala",
+      "value": "spared",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_kirrahe",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_rana",
+      "value": "spared",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_balak",
+      "value": "released",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_tali_data",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_parasini",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_fist",
+      "value": "killed",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_conrad",
+      "value": "kind",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "me1_jilani",
+      "value": "punched",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me1_kyle",
+      "value": "arrested",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "me1_toombs",
+      "value": "stopped",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "me1_helena",
+      "value": "reformed",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "me2_collector_base",
+      "value": "destroyed",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_maelon_data",
+      "value": "retained",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_maelon",
+      "value": "spared",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_heretics",
+      "value": "rewritten",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_tali_trial",
+      "value": "cleared",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_samara_morinth",
+      "value": "samara",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_romance",
+      "value": "faithful",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_shadow_broker",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_arrival",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_overlord",
+      "value": "grissom",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_garrus_sidonis",
+      "value": "killed",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_aresh",
+      "value": "spared",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_ronald",
+      "value": "arrested",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_kolyat",
+      "value": "stopped",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_zaeed_vido",
+      "value": "vido",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_graybox",
+      "value": "kept",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_spectre",
+      "value": "restored",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_jilani",
+      "value": "punched",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_firewalker",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_garrus",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_tali",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_mordin",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_legion",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_miranda",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_jacob",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_jack",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_grunt",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_thane",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_samara",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_kasumi",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_zaeed",
+      "value": "loyal",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me2_crew",
+      "value": "all",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "genophage",
+      "value": "cured",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mordin_fate",
+      "value": "sacrificed",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "rannoch",
+      "value": "peace",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_koris",
+      "value": "saved",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_virmire_fate",
+      "value": "normandy",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_salarian_councilor",
+      "value": "thane",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_udina",
+      "value": "squadmate",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_rachni",
+      "value": "rescued",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_grunt",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_grissom",
+      "value": "support",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_miranda",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_samara",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_falere",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_jacob",
+      "value": "saved",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_kasumi",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_zaeed",
+      "value": "alive",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "me3_balak",
+      "value": "joined",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_javik",
+      "value": "recruited",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_javik_shard",
+      "value": "touched",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_edi_joker",
+      "value": "together",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_garrus_tali",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "leviathan_dlc",
+      "value": "completed",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "omega_dlc",
+      "value": "completed",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_petrovsky",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_citadel_dlc",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_brooks",
+      "value": "dead",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_doctor",
+      "value": "michel",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_engineers",
+      "value": "aboard",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_kelly",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_allers",
+      "value": "aboard",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_cortez",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_conrad",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_eclipse",
+      "value": "sayn",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_tim",
+      "value": "suicide",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_romance",
+      "value": "ashley",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "me3_readiness",
+      "value": "high",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "shepard_fate",
+      "value": "dead",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "ryder",
+      "value": "scott",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "ryder_name",
+      "value": "Scott",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_twin",
+      "value": "truth",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_eos",
+      "value": "science",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_voeld_facility",
+      "value": "captives",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_voeld_ai",
+      "value": "angara",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "mea_kadara",
+      "value": "sloane",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_terev",
+      "value": "executed",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_elaaden",
+      "value": "krogan",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_outposts",
+      "value": "all",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_salarian",
+      "value": "raeka",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_asari",
+      "value": "vederia",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_avitus",
+      "value": "avitus",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_akksul",
+      "value": "spared",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "mea_kalinda",
+      "value": "kalinda",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_verand",
+      "value": "free",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_aroane",
+      "value": "spared",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "mea_primus_deal",
+      "value": "accepted",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_dunn",
+      "value": "alive",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_ambassador",
+      "value": "moshae",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_secrets",
+      "value": "all",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_spender",
+      "value": "demoted",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_aden",
+      "value": "arrested",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "mea_nilken",
+      "value": "exiled",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_protest",
+      "value": "arrested",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_knight",
+      "value": "talked",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_formula",
+      "value": "nakamoto",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "mea_water",
+      "value": "nexus",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "mea_kett_truth",
+      "value": "yes",
+      "decided_by": "maintainer"
+    },
+    {
+      "id": "mea_gil",
+      "value": "yes",
+      "decided_by": "proposal"
+    },
+    {
+      "id": "mea_romance",
+      "value": "peebee",
+      "decided_by": "maintainer"
+    }
+  ]
+}

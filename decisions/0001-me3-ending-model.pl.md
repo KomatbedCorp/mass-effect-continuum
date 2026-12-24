@@ -85,7 +85,7 @@ Szkic rekomendował model B ze Zniszczeniem, głównie dlatego, że jedną histo
 
 1. **Trzy wersje:** Zniszczenie, Kontrola i Synteza. Każda ma własne przyczyny, główny konflikt i pełny finał. Żadna nie jest przedstawiana jako prawdziwa.
 2. **Odmowa pozostaje poza tą trójką.** Nic nie potwierdza, że cywilizacje tego cyklu przetrwały, więc mogłaby najwyżej stać się osobnym krótkim tekstem o późniejszym cyklu.
-3. **Jedna ustalona historia na wersję.** Każda wersja ma jeden wynik Rannoch, jeden wynik genofagium i jeden los Sheparda. Dzięki temu pilnujemy trzech historii zamiast 18 kombinacji. Konkretne wyniki wymagają osobnej decyzji.
+3. **Jedna historia wspólna dla wszystkich wersji.** Opiekun projektu wybrał później jeden zestaw decyzji z gier, zapisany w [ADR-0002](0002-shared-game-canon.pl.md). Różni się tylko finał, więc pilnujemy jednego tła zamiast 18 kombinacji.
 4. **Wspólne pytania, a nie wspólne wydarzenia.** Wszystkie wersje pytają, kto ma prawo pilnować pokoju i za jaką cenę. Wydarzenie może się powtórzyć tylko wtedy, gdy w każdej wersji ma własną przyczynę.
 5. **Jedna wersja naraz.** Najpierw krótkie zarysy wszystkich trzech, potem ukończenie jednej przed rozpoczęciem następnej. Dzięki temu szybko powstanie jedna pełna opowieść.
 
@@ -111,9 +111,9 @@ To punkty wyjścia do rozmowy (F), a nie zatwierdzone fabuły.
 ## Skutki dla stanu świata
 
 - **`me3_ending`:** zapisy „Continuum” używają wartości `destroy`, `control` lub `synthesis`. Zapisy o `refusal` zostają, bo opisują gry.
-- **`rannoch`:** jeden wynik na wersję, nadal otwarte. Niezależnie od wyboru ocalałe gethy giną w Zniszczeniu.
-- **`genophage` i przywództwo na Tuchance:** jeden wynik na wersję, nadal otwarte.
-- **`shepard_fate`:** w Kontroli i Syntezie biologiczne życie Sheparda się kończy. W Zniszczeniu sprawa jest otwarta; scena oddechu nie dowodzi powrotu do zdrowia.
+- **`rannoch`:** pokój we wszystkich wersjach (ADR-0002). Ocalałe gethy giną potem w Zniszczeniu.
+- **`genophage` i przywództwo na Tuchance:** wyleczone pod wodzą Wrexa we wszystkich wersjach (ADR-0002).
+- **`shepard_fate`:** w Kontroli i Syntezie biologiczne życie Sheparda się kończy. ADR-0002 przyjmuje to samo dla Zniszczenia.
 - **Przekaźniki:** w Kontroli i Syntezie Żniwiarze mogą pomóc w odbudowie. W Zniszczeniu potrzeba innych zasobów i prawdopodobnie więcej czasu.
 - **Andromeda:** nie zakładamy tam żadnego działania Tygla. Decyzje Rydera pozostają otwarte.
 
@@ -127,7 +127,7 @@ To punkty wyjścia do rozmowy (F), a nie zatwierdzone fabuły.
 
 1. Opiekun projektu potwierdza lub zmienia proponowany zakres, w tym miejsce Odmowy.
 2. PR-y 5, 7 i 9 przechodzą recenzję, żeby cytowane dowody były na main, zanim ta decyzja dostanie status `accepted`.
-3. Kolejna decyzja ustala wyniki Rannoch i genofagium, los Sheparda w każdej wersji oraz epokę. Propozycja jest w [ADR-0002](0002-version-world-states.pl.md).
+3. Opiekun projektu potwierdza odpowiedzi zostawione Claude’owi i epokę w [ADR-0002](0002-shared-game-canon.pl.md).
 4. Opiekun projektu ocenia [proponowane zarysy](../story/outlines.pl.md), a potem następuje wybór tej, która zostanie napisana jako pierwsza.
 5. Późniejsza zmiana modelu wymaga nowej decyzji zastępującej tę.
 
