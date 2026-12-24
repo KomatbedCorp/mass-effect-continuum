@@ -10,6 +10,10 @@ This is a research index, not an alleged leaked script. Evidence is classified i
 - **Mass Effect: Universe reporting:** preserve provenance of claims; publications repeating Dantics are not independent sources. Developer comments describe a work in progress, not the final story.
 - **Fan interpretations:** record alternatives and disconfirming evidence; no invented sources or guaranteed probabilities.
 
+## Audits
+
+- [Quarian ark, Benefactor and N7 distress signal](ark-benefactor-audit.md) · [Polski](ark-benefactor-audit.pl.md) — proposed source and hypothesis audit; primary-material verification pending.
+
 ## Starting evidence
 The official N7 2023 transmissions explicitly reference an Andromeda distress signal; the official 2025 artwork depicts a Krogan civil war. The official Annihilation announcement establishes the Quarian ark premise. These facts do not establish the identity of the Benefactor, sender of the distress signal, or the cancelled game's complete plot. See the records for links and evidence limits.
 
