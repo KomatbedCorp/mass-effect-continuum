@@ -8,7 +8,7 @@ Właściciel decyzji: @Komatbed
 Powiązane PR-y: dowody w [PR 5](https://github.com/KomatbedCorp/mass-effect-continuum/pull/5), [PR 7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) i [PR 9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9), wszystkie jeszcze niescalone
 Zastępuje: nic
 
-**Spoilery z całej trylogii. To rekomendacja, a nie zatwierdzony wybór.**
+**Spoilery z całej trylogii.** Opiekun projektu wybrał model A 24 grudnia 2026. Dokument zachowuje status `proposed`, dopóki ten PR nie przejdzie recenzji, a cytowane dowody nie trafią na main.
 
 ## Pytanie i ograniczenia
 
@@ -75,51 +75,64 @@ To ocena redakcyjna, a nie pomiar.
 | Szansa na ukończenie | Mała | Duża | Średnia |
 | Ryzyko złamania zasady 2 | Małe | Małe, jeśli wybór jest jawny | Duże |
 
-## Rekomendacja
+## Wybrana możliwość i uzasadnienie
 
-**Niczego jeszcze nie wybrano. Rekomendacja: model B i Zniszczenie jako gałąź.**
+**Wybór opiekuna projektu: model A, osobna historia dla każdego zakończenia.**
 
-Model B najlepiej pasuje do ukończonego utworu literackiego. Za skupienie płaci otwarcie, pomijając galaktyki części graczy. Model C ten koszt ukrywa, a model A go mnoży.
+Szkic rekomendował model B ze Zniszczeniem, głównie dlatego, że jedną historię łatwiej ukończyć. Opiekun wybrał model, który nie pomija żadnego z obsługiwanych zakończeń i nie zaciera różnic między nimi. Koszt jest znany: kilka fabuł zamiast jednej. Poniższy zakres to propozycja, jak nad tym kosztem zapanować. **Nie jest jeszcze zatwierdzony.**
 
-Gałąź to osobny wybór:
+### Proponowany zakres
 
-| Gałąź | Co daje historii | Ile kosztuje |
+1. **Trzy wersje:** Zniszczenie, Kontrola i Synteza. Każda ma własne przyczyny, główny konflikt i pełny finał. Żadna nie jest przedstawiana jako prawdziwa.
+2. **Odmowa pozostaje poza tą trójką.** Nic nie potwierdza, że cywilizacje tego cyklu przetrwały, więc mogłaby najwyżej stać się osobnym krótkim tekstem o późniejszym cyklu.
+3. **Jedna ustalona historia na wersję.** Każda wersja ma jeden wynik Rannoch, jeden wynik genofagium i jeden los Sheparda. Dzięki temu pilnujemy trzech historii zamiast 18 kombinacji. Konkretne wyniki wymagają osobnej decyzji.
+4. **Wspólne pytania, a nie wspólne wydarzenia.** Wszystkie wersje pytają, kto ma prawo pilnować pokoju i za jaką cenę. Wydarzenie może się powtórzyć tylko wtedy, gdy w każdej wersji ma własną przyczynę.
+5. **Jedna wersja naraz.** Najpierw krótkie zarysy wszystkich trzech, potem ukończenie jednej przed rozpoczęciem następnej. Dzięki temu szybko powstanie jedna pełna opowieść.
+
+### Czym różnią się wersje
+
+To punkty wyjścia do rozmowy (F), a nie zatwierdzone fabuły.
+
+| Wersja | Sytuacja odziedziczona po zakończeniu | Pytanie, które może postawić historia |
 |---|---|---|
-| **Zniszczenie** (rekomendowane) | Żniwiarze nie rozstrzygną żadnego konfliktu, więc muszą to zrobić ludzie, inne gatunki i instytucje. Wyraźna wina i żałoba po EDI i gethach. | Nie ma EDI ani ocalałych gethów. Potęga gethów, ważna w materiałach N7 i przeciekach, nie może po prostu wrócić. |
-| Kontrola | Mocne pytanie o władzę i jej prawomocność pod okiem strażnika wywodzącego się z Sheparda. | Obecność strażnika trzeba tłumaczyć w każdym kryzysie, a dziedzictwo Sheparda może przyćmić nowego bohatera (zasada 1). |
-| Synteza | Najbardziej niezwykłe społeczeństwo oraz pytania o zgodę i tożsamość. | W każdej scenie trzeba definiować odmienione życie, a opublikowanych szczegółów jest mało. |
-| Odmowa | Tragiczna, odległa opowieść o dziedzictwie. | Nic nie potwierdza, że cywilizacje tego cyklu przetrwały, więc byłby to inny projekt. |
+| **Zniszczenie** | Nie ma Żniwiarzy, ale też EDI ani ocalałych gethów. Odbudowa zależy od tych, którzy przeżyli. | Kto odpowiada za zwycięstwo opłacone życiem sojuszników? |
+| **Kontrola** | Żniwiarze pozostają, a kieruje nimi inteligencja wywodząca się z Sheparda. | Czy pokój jest prawowity, jeśli nikt nie może odmówić jego strażnikowi? |
+| **Synteza** | Życie organiczne i syntetyczne zostało zmienione. Żniwiarze pozostają jako pomocnicy. | Co jesteśmy sobie winni po zmianie, na którą nikt się nie zgodził? |
 
-**Najmocniejszy kontrargument:** Zniszczenie usuwa gethy, jeden z najlepszych wątków serii. Jeśli cywilizacja gethów jest w Twoim „Continuum” niezbędna, wybierz Kontrolę lub Syntezę. Po Zniszczeniu każdy późniejszy lud syntetyczny musi być nowy i mieć własną historię, a nie być kopią zapasową Legiona, EDI czy utraconych gethów.
+### Wynikające z tego zasady
 
-**„The Last Ark” może pozostać neutralna.** Nie można zakładać, że pasażerowie arki quarian i Ryder wiedzą, jak skończyła się wojna. Opowieść nie musi wskazywać zakończenia, dopóki nie nawiąże kontaktu z Drogą Mleczną. Można więc nad nią pracować niezależnie od wybranego modelu.
+- Każdy późniejszy lud syntetyczny w wersji ze Zniszczeniem musi być nowy, a nie być kopią zapasową Legiona, EDI czy utraconych gethów.
+- Strażnik w Kontroli musi mieć określone cele i ograniczenia, inaczej rozstrzygnie każdy konflikt (konstytucja, zasada 5).
+- Przed napisaniem pierwszej sceny Syntezy trzeba uzgodnić, co dokładnie się zmieniło.
+- Każda przyszła scena, wydarzenie i stan postaci ma warunek `me3_ending`, chyba że obowiązuje we wszystkich trzech wersjach.
+
+**„The Last Ark” może pozostać jedną opowieścią.** Nie można zakładać, że pasażerowie arki quarian i Ryder wiedzą, jak skończyła się wojna. Jeden tekst może poprzedzać wszystkie trzy wersje, dopóki nie nawiązuje kontaktu z Drogą Mleczną.
 
 ## Skutki dla stanu świata
 
-Jeśli rekomendacja zostanie przyjęta:
-
-- **`me3_ending`:** zapisy „Continuum” używają wartości `destroy`. Zapisy o innych zakończeniach zostają, bo opisują gry.
-- **`rannoch`:** nadal otwarte. Po pokoju strata gethów boli najbardziej; zwycięstwo gethów oznacza, że zniszczona została także Wędrowna Flota. Potrzebna osobna decyzja.
-- **`genophage` i przywództwo na Tuchance:** nadal otwarte. Krogańska wojna domowa pasuje do obu wyników, ale z innych przyczyn.
-- **`shepard_fate`:** nadal otwarte. Scena oddechu nie dowodzi powrotu do zdrowia. W historii osadzonej stulecia później Shepard powinien być dziedzictwem, a nie gościnnym występem.
-- **Przekaźniki:** uszkodzone w różnym stopniu. Odbudowa bez Żniwiarzy wymaga czasu, zasobów i ma cenę polityczną.
+- **`me3_ending`:** zapisy „Continuum” używają wartości `destroy`, `control` lub `synthesis`. Zapisy o `refusal` zostają, bo opisują gry.
+- **`rannoch`:** jeden wynik na wersję, nadal otwarte. Niezależnie od wyboru ocalałe gethy giną w Zniszczeniu.
+- **`genophage` i przywództwo na Tuchance:** jeden wynik na wersję, nadal otwarte.
+- **`shepard_fate`:** w Kontroli i Syntezie biologiczne życie Sheparda się kończy. W Zniszczeniu sprawa jest otwarta; scena oddechu nie dowodzi powrotu do zdrowia.
+- **Przekaźniki:** w Kontroli i Syntezie Żniwiarze mogą pomóc w odbudowie. W Zniszczeniu potrzeba innych zasobów i prawdopodobnie więcej czasu.
 - **Andromeda:** nie zakładamy tam żadnego działania Tygla. Decyzje Rydera pozostają otwarte.
 
 ## Zmiany w projekcie
 
 - Ta propozycja nie zmienia danych. Nie zatwierdza żadnego wydarzenia, postaci ani tajemnicy.
 - Tożsamość Dobroczyńcy (MYS-BENEFACTOR) pozostaje otwarta.
-- Po przyjęciu decyzji `story/README.md` i oba pliki README powinny podać model bez dużych spoilerów.
+- Po przyjęciu decyzji `story/README.md` i oba pliki README powinny bez dużych spoilerów informować, że „Continuum” ma osobne wersje dla różnych zakończeń.
 
 ## Dalsze kroki i otwarte pytania
 
-1. Opiekun projektu wybiera model, a przy modelu B także gałąź.
+1. Opiekun projektu potwierdza lub zmienia proponowany zakres, w tym miejsce Odmowy.
 2. PR-y 5, 7 i 9 przechodzą recenzję, żeby cytowane dowody były na main, zanim ta decyzja dostanie status `accepted`.
-3. Osobno zapadają decyzje o Rannoch, genofagium i epoce.
-4. Późniejsza zmiana modelu wymaga nowej decyzji zastępującej tę.
+3. Kolejna decyzja ustala wyniki Rannoch i genofagium, los Sheparda w każdej wersji oraz epokę.
+4. Powstają krótkie zarysy wszystkich trzech wersji, a potem wybór tej, która zostanie napisana jako pierwsza.
+5. Późniejsza zmiana modelu wymaga nowej decyzji zastępującej tę.
 
-Otwarte pozostaje, czy krótkie teksty towarzyszące mają pokazać inne zakończenia i jak daleko poza znane ofiary sięgnęły zniszczenia życia syntetycznego.
+Otwarte pozostaje, czy wszystkie wersje mają wspólną epokę i bohatera oraz jak daleko poza znane ofiary sięgnęły zniszczenia życia syntetycznego.
 
 ## Zatwierdzenie przez człowieka
 
-Oczekuje. Uzupełnia opiekun projektu.
+Opiekun projektu wybrał model 24 grudnia 2026. Zatwierdzenie proponowanego zakresu i tego PR-a jeszcze oczekuje.

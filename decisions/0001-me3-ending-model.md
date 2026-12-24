@@ -8,7 +8,7 @@ Owner: @Komatbed
 Related issue / PR: evidence in [PR #5](https://github.com/KomatbedCorp/mass-effect-continuum/pull/5), [PR #7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) and [PR #9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9), all unmerged
 Supersedes: none
 
-**Spoilers for the whole trilogy. This is a recommendation, not an approved choice.**
+**Spoilers for the whole trilogy.** The maintainer chose Model A on 2026-12-24. The record stays `proposed` until this PR is reviewed and the evidence it cites is on main.
 
 ## Question and constraints
 
@@ -77,49 +77,62 @@ Editorial judgement, not measurement.
 
 ## Chosen option and reasoning
 
-**None chosen yet. Recommendation: Model B, with Destroy as the branch.**
+**Chosen by the maintainer: Model A, separate histories for each ending.**
 
-Model B fits a finished literary work best. It pays for its focus openly, by leaving some players' galaxies out, where Model C hides the cost and Model A multiplies it.
+The draft had recommended Model B with Destroy, mainly because one history is easier to finish. The maintainer chose the model that leaves no supported ending out and does not flatten their differences. The cost is known: several plots instead of one. The scope below is a proposal for keeping that cost manageable, and is **not yet approved**.
 
-The branch is a separate choice:
+### Proposed scope
 
-| Branch | What it gives the story | What it costs the story |
+1. **Three versions:** Destroy, Control and Synthesis. Each has its own causes, central conflict and complete ending. None is presented as the true one.
+2. **Refusal stays outside the three.** No surviving current-cycle civilization is established, so it could at most become a separate short text about the later cycle.
+3. **One declared history per version.** Each version fixes one Rannoch outcome, one genophage outcome and one Shepard fate. This gives three histories to maintain instead of 18 combinations. The specific outcomes need their own decision.
+4. **Shared questions, not shared events.** All versions ask who has the right to secure peace, and at what price. An event may recur only if each version gives it its own cause.
+5. **One version at a time.** Outline all three briefly, then finish one before drafting the next, so that a complete story exists early.
+
+### What makes each version distinct
+
+These are starting points for discussion (F), not approved plots.
+
+| Version | Situation inherited from the ending | Question the story could ask |
 |---|---|---|
-| **Destroy** (recommended) | No Reapers to settle every conflict, so people and institutions must. Clear guilt and grief over EDI and the geth. | Surviving geth and EDI are gone. A geth power, prominent in the N7 material and leaks, cannot simply return. |
-| Control | A strong question about power and legitimacy under a guardian derived from Shepard. | That guardian must be explained in every crisis, and Shepard's legacy may crowd out the new protagonist (rule 1). |
-| Synthesis | The most unusual society, with questions of consent and identity. | Requires defining a changed form of life in every scene, on little published detail. |
-| Refusal | A tragic, distant story about inheritance. | No surviving current-cycle civilization is established, so it would be a different project. |
+| **Destroy** | No Reapers, and no EDI or surviving geth. Recovery depends on the survivors. | Who answers for a victory paid for with allies' lives? |
+| **Control** | Reapers remain, directed by a Shepard-derived intelligence. | Can peace be legitimate if nobody can refuse its guardian? |
+| **Synthesis** | Organic and synthetic life has been changed. Reapers remain as helpers. | What do people owe each other after a change nobody consented to? |
 
-**Strongest objection:** Destroy removes the geth, one of the franchise's best threads. If a geth civilization is essential to your Continuum, choose Control or Synthesis instead. Under Destroy, any later synthetic people must be new, with a history of its own, and not a backup of Legion, EDI or the lost geth.
+### Rules that follow
 
-**The Last Ark can stay neutral.** The quarian ark's passengers and Ryder cannot be presumed to know how the war ended. The story can avoid naming an ending unless it establishes contact with the Milky Way. This lets work on it proceed whichever model is chosen.
+- Any later synthetic people in the Destroy version must be new, not a backup of Legion, EDI or the lost geth.
+- The guardian in Control needs stated goals and limits, or it settles every conflict (constitution, rule 5).
+- Synthesis needs an agreed description of what changed before any scene is written.
+- Every future scene, event and character state carries an `me3_ending` condition unless it holds in all three versions.
+
+**The Last Ark can stay a single story.** The quarian ark's passengers and Ryder cannot be presumed to know how the war ended. One text can precede all three versions as long as it does not establish contact with the Milky Way.
 
 ## Consequences by world-state (ME3/MEA)
 
-If the recommendation is accepted:
-
-- **`me3_ending`:** Continuum records use `destroy`. Existing records for other endings stay, since they describe the games.
-- **`rannoch`:** still open. Peace makes the loss of the geth heaviest; a geth victory means the Migrant Fleet was destroyed as well. Needs its own decision.
-- **`genophage` and Tuchanka leadership:** still open. A krogan civil war fits either outcome, with different causes.
-- **`shepard_fate`:** still open. The breathing scene is not proof of recovery. In a story set centuries later, Shepard should be a legacy, not a cameo.
-- **Relays:** damaged to a degree that varies. Reconstruction without Reaper help needs time, resources and a political price.
+- **`me3_ending`:** Continuum records use `destroy`, `control` or `synthesis`. Records about `refusal` stay, since they describe the games.
+- **`rannoch`:** one outcome per version, still open. Whatever is chosen, surviving geth are lost in Destroy.
+- **`genophage` and Tuchanka leadership:** one outcome per version, still open.
+- **`shepard_fate`:** biological Shepard is dead in Control and Synthesis. In Destroy it is open; the breathing scene is not proof of recovery.
+- **Relays:** Reapers can help rebuild in Control and Synthesis. In Destroy the work needs other resources and probably more time.
 - **Andromeda:** no effect of the Crucible is assumed there. Ryder's choices remain open.
 
 ## Affected events, characters, mysteries and public descriptions
 
 - No data records change in this proposal. No event, character or mystery has been approved.
 - The identity of the Benefactor (MYS-BENEFACTOR) is unaffected and stays open.
-- After acceptance, `story/README.md` and both READMEs should name the model in spoiler-light wording.
+- After acceptance, `story/README.md` and both READMEs should say, in spoiler-light wording, that Continuum has separate versions for different endings.
 
 ## Migration plan and unresolved questions
 
-1. The maintainer chooses a model and, for Model B, a branch.
+1. The maintainer confirms or changes the proposed scope, including the place of Refusal.
 2. PRs #5, #7 and #9 are reviewed, so that the evidence cited here is on main before this ADR becomes `accepted`.
-3. Separate decisions follow for Rannoch, the genophage and the era.
-4. A later change of model requires a superseding ADR.
+3. A follow-up decision sets the Rannoch, genophage and Shepard outcomes for each version, and the era.
+4. Short outlines of all three versions follow, then the choice of which to write first.
+5. A later change of model requires a superseding ADR.
 
-Unresolved: whether short companion pieces should show other endings, and how far damage to synthetic life reached beyond the known casualties.
+Unresolved: whether all versions share an era and a protagonist, and how far damage to synthetic life reached beyond the known casualties.
 
 ## Human approval (PR link and reviewer)
 
-Pending. To be completed by the maintainer.
+The maintainer chose the model on 2026-12-24. Approval of the proposed scope and of this PR is pending.
