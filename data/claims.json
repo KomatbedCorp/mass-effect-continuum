@@ -33,6 +33,543 @@
     "uncertainty": "Primary novel still needs full audit."
   },
   {
+    "id": "CLM-TRILOGY-2183",
+    "statement": "Sovereign's attack on the Citadel and the original Normandy's subsequent loss occur in 2183.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TRILOGY-TIMELINE-PRIMA"
+    ],
+    "conditions": {},
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-TRILOGY-2185",
+    "statement": "Shepard is revived and leads the confrontation with the Collectors in 2185.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TRILOGY-TIMELINE-PRIMA"
+    ],
+    "conditions": {},
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-TRILOGY-2186",
+    "statement": "The Reaper invasion and the Crucible decision occur in 2186.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TRILOGY-TIMELINE-PRIMA"
+    ],
+    "conditions": {},
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-EXTENDED-CUT-SCOPE",
+    "statement": "The 2012 Extended Cut was presented by BioWare as an expansion providing greater detail on player-choice outcomes.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-EXTENDED-CUT"
+    ],
+    "conditions": {},
+    "uncertainty": "Official release description, not selection of one ending."
+  },
+  {
+    "id": "CLM-ME3-DESTROY-REAPERS",
+    "statement": "Destroy ends the Reaper war by eliminating the Reapers.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "destroy"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME3-DESTROY-SYNTHETICS",
+    "statement": "Destroy also kills EDI and the geth that survived Rannoch; it is not an exclusively anti-Reaper weapon.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "destroy"
+    },
+    "uncertainty": "Scope beyond known synthetic casualties is not fully established; no blanket claim about every software tool, distant system or Andromeda."
+  },
+  {
+    "id": "CLM-ME3-DESTROY-BREATH",
+    "statement": "In a high-strength Destroy variant an additional scene indicates Shepard is breathing.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "destroy",
+      "shepard_fate": "survived"
+    },
+    "uncertainty": "Immediate survival signal, not confirmed recovery or subsequent lifespan; version-specific thresholds not encoded."
+  },
+  {
+    "id": "CLM-ME3-DESTROY-DEATH",
+    "statement": "Destroy also has variants in which Shepard does not survive.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "destroy",
+      "shepard_fate": "dead"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME3-CONTROL",
+    "statement": "Control sacrifices biological Shepard and a Shepard-derived intelligence directs the surviving Reapers.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "control"
+    },
+    "uncertainty": "Continuity of consciousness and long-term conduct not established."
+  },
+  {
+    "id": "CLM-ME3-CONTROL-REBUILD",
+    "statement": "The Control epilogue shows Reapers assisting reconstruction.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "control"
+    },
+    "uncertainty": "No confirmed final reconstruction date, future political arrangement or later technological parity."
+  },
+  {
+    "id": "CLM-ME3-SYNTHESIS",
+    "statement": "Synthesis sacrifices Shepard and changes organic and synthetic life in the affected galaxy; the Reaper harvest ceases.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "synthesis"
+    },
+    "uncertainty": "Scope and detailed biological, technological, social and ethical consequences not specified here."
+  },
+  {
+    "id": "CLM-ME3-SYNTHESIS-REAPERS",
+    "statement": "Synthesis depicts surviving Reapers aiding reconstruction and EDI narrating the changed world.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "synthesis"
+    },
+    "uncertainty": "Not evidence for permanent universal peace or compulsory spread to another galaxy."
+  },
+  {
+    "id": "CLM-ME3-REFUSAL",
+    "statement": "Refusal leaves the Reapers pursuing the harvest of the current cycle.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "refusal"
+    },
+    "uncertainty": "Exact individual deaths and dates not shown for everyone."
+  },
+  {
+    "id": "CLM-ME3-REFUSAL-ARCHIVE",
+    "statement": "The Refusal epilogue indicates Liara's archived knowledge reaches a later civilization that avoids the Reaper fate.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "refusal"
+    },
+    "uncertainty": "No demonstrated survival of current Milky Way institutions or fixed connection to Andromeda."
+  },
+  {
+    "id": "CLM-ME3-RELAYS-DESTROY",
+    "statement": "In Extended Cut Destroy, relay damage varies with the outcome; reconstruction cannot be presumed instantaneous.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "destroy"
+    },
+    "uncertainty": "Avoid extrapolating original release visuals to all Extended Cut variants."
+  },
+  {
+    "id": "CLM-ME3-RELAYS-CONTROL",
+    "statement": "In Extended Cut Control, damaged relays can be rebuilt with Reaper assistance.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "control"
+    },
+    "uncertainty": "No fixed timetable or universal network status."
+  },
+  {
+    "id": "CLM-ME3-RELAYS-SYNTHESIS",
+    "statement": "In Extended Cut Synthesis the relay network is affected and reconstruction is part of the epilogue.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-ENDINGS-RPGSITE",
+      "SRC-ME3-ENDINGS-GR",
+      "SRC-ME3-EVENTS-RECAP"
+    ],
+    "conditions": {
+      "me3_ending": "synthesis"
+    },
+    "uncertainty": "No fixed timetable or universal network status."
+  },
+  {
+    "id": "CLM-ME3-RELAY-TECH",
+    "statement": "Known relays enable very fast transit through corridors between relay nodes; primary and secondary ranges and targeting differ.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RELAY-CODEX"
+    ],
+    "conditions": {},
+    "uncertainty": "Does not establish a relay spanning the distance to Andromeda or unrestricted FTL travel."
+  },
+  {
+    "id": "CLM-ME3-RANNOCH-PEACE",
+    "statement": "At Rannoch the quarian and geth fleets can both survive and cooperate.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RANNOCH-GG",
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "rannoch": "peace"
+    },
+    "uncertainty": "This is a pre-Crucible outcome conditional on other choices; not proof of later synthetic survival."
+  },
+  {
+    "id": "CLM-ME3-RANNOCH-PEACE-PREREQ",
+    "statement": "The peace option requires Tali and Legion to be available, a prior fighter-squadrons mission and additional reputation/choice conditions.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RANNOCH-FIGHTERS",
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "rannoch": "peace"
+    },
+    "uncertainty": "Exact points and release-specific requirements need replay."
+  },
+  {
+    "id": "CLM-ME3-RANNOCH-GETH",
+    "statement": "Choosing the geth without peace results in destruction of the Migrant Fleet.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RANNOCH-GG",
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "rannoch": "geth"
+    },
+    "uncertainty": "Does not establish extinction of every quarian elsewhere or in Andromeda."
+  },
+  {
+    "id": "CLM-ME3-RANNOCH-QUARIAN",
+    "statement": "Choosing the quarians at Rannoch without peace destroys the opposing geth.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RANNOCH-GG",
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "rannoch": "quarian"
+    },
+    "uncertainty": "Does not establish the fate of every hypothetical offsite program, nor justify re-creation."
+  },
+  {
+    "id": "CLM-ME3-TALI-GETH",
+    "statement": "If Tali is present, she dies after the Migrant Fleet is destroyed in the geth victory outcome.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RANNOCH-GG",
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "rannoch": "geth",
+      "tali_at_rannoch": "present"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME3-LEGION-PEACE",
+    "statement": "Legion sacrifices itself to disseminate the code in the peace outcome.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RANNOCH-GG",
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "rannoch": "peace",
+      "legion_at_rannoch": "present"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME3-GENOPHAGE-CURE",
+    "statement": "A real treatment can remove the genophage in the Tuchanka outcome.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-TUCHANKA-PRIMA"
+    ],
+    "conditions": {
+      "genophage": "cured"
+    },
+    "uncertainty": "No particular future population rate or political allegiance is guaranteed."
+  },
+  {
+    "id": "CLM-ME3-GENOPHAGE-SABOTAGE",
+    "statement": "The treatment can be sabotaged, with krogan initially led to believe it worked.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-TUCHANKA-PRIMA"
+    ],
+    "conditions": {
+      "genophage": "sabotaged"
+    },
+    "uncertainty": "Future discovery and response depends on leadership and evidence."
+  },
+  {
+    "id": "CLM-ME3-WREX-SABOTAGE",
+    "statement": "If Wrex leads at Tuchanka, a sabotaged cure brings later discovery and his death in the confrontation.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-TUCHANKA-PRIMA"
+    ],
+    "conditions": {
+      "genophage": "sabotaged",
+      "tuchanka_leader": "wrex"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME3-MORDIN-CURE",
+    "statement": "If Mordin is present and the cure is administered, he dies achieving the cure.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-TUCHANKA-PRIMA"
+    ],
+    "conditions": {
+      "genophage": "cured",
+      "mordin_at_tuchanka": "present"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME3-MORDIN-PERSUADE",
+    "statement": "With Wreav leading, Eve dead and Mordin present, the player can persuade Mordin to allow sabotage and live through Tuchanka.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-TUCHANKA-PRIMA"
+    ],
+    "conditions": {
+      "genophage": "sabotaged",
+      "tuchanka_leader": "wreav",
+      "eve_fate": "dead",
+      "mordin_at_tuchanka": "present",
+      "mordin_sabotage": "persuaded"
+    },
+    "uncertainty": "Survival of Tuchanka only, not guaranteed long-term survival."
+  },
+  {
+    "id": "CLM-ME3-MAELON-DATA",
+    "statement": "The research data from Mordin's ME2 loyalty mission affects the treatment of Eve.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TRILOGY-CHOICES-RPGSITE",
+      "SRC-ME3-TUCHANKA-PRIMA"
+    ],
+    "conditions": {},
+    "uncertainty": "Exact unavailable-data branch and substitute doctor's scenes need primary check."
+  },
+  {
+    "id": "CLM-ME1-COUNCIL-SAVE",
+    "statement": "Saving the original Council at the end of ME1 retains its members into ME2 and the Destiny Ascension as an ME3 asset.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "me1_council": "saved"
+    },
+    "uncertainty": "Does not establish survival of every member in ME3 or later constitutional form."
+  },
+  {
+    "id": "CLM-ME1-COUNCIL-SACRIFICE",
+    "statement": "Sacrificing the original Council leads to replacement councillors and different fleet assets.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "me1_council": "sacrificed"
+    },
+    "uncertainty": "Does not establish permanent human dominance."
+  },
+  {
+    "id": "CLM-ME3-RACHNI-QUEEN",
+    "statement": "Rescuing the original queen in ME3 after sparing her in ME1 yields cooperative rachni.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RACHNI-RPGSITE"
+    ],
+    "conditions": {
+      "me1_rachni": "spared",
+      "me3_rachni": "rescued"
+    },
+    "uncertainty": "No assurance of later population growth or government."
+  },
+  {
+    "id": "CLM-ME3-RACHNI-BREEDER",
+    "statement": "Rescuing the substitute breeder if the original queen died leads to later betrayal.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-RACHNI-RPGSITE",
+      "SRC-TRILOGY-CHOICES-RPGSITE"
+    ],
+    "conditions": {
+      "me1_rachni": "killed",
+      "me3_rachni": "rescued"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME2-COLLECTOR-DESTROY",
+    "statement": "Destroying the Collector base changes the Reaper-derived asset available in ME3.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME2-COLLECTOR-BASE"
+    ],
+    "conditions": {
+      "me2_collector_base": "destroyed"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME2-COLLECTOR-PRESERVE",
+    "statement": "Preserving the Collector base changes the Reaper-derived asset available in ME3.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME2-COLLECTOR-BASE"
+    ],
+    "conditions": {
+      "me2_collector_base": "preserved"
+    },
+    "uncertainty": "Published outcome via secondary sources; verify exact scene in owned game."
+  },
+  {
+    "id": "CLM-ME2-SQUAD-VARIANTS",
+    "statement": "The Collector base mission has variable squad and crew survival governed by earlier choices and mission outcomes.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME2-SUICIDE-MISSION"
+    ],
+    "conditions": {},
+    "uncertainty": "Individual roster and exact requirements need separate character audit."
+  },
+  {
+    "id": "CLM-ME3-LEVIATHAN-ORIGIN",
+    "statement": "In the Leviathan-related dialogue the Catalyst identifies its creators and the origin of the Reapers.",
+    "kind": "K",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-LEVIATHAN-DIALOGUE"
+    ],
+    "conditions": {
+      "leviathan_dlc": "completed"
+    },
+    "uncertainty": "Condition refers to Shepard gaining knowledge, not the existence of Leviathans in skipped DLC branches or their later actions."
+  },
+  {
+    "id": "CLM-ME3-OMEGA-SCOPE",
+    "statement": "The official Omega DLC production post describes the conflict for Omega and contrasting approaches to liberation.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-ME3-OMEGA-DEV"
+    ],
+    "conditions": {},
+    "uncertainty": "No postwar political status or survival inferred."
+  },
+  {
     "id": "CLM-BENEFACTOR",
     "statement": "Valente indicated the team had an answer for the Benefactor's identity.",
     "kind": "T",

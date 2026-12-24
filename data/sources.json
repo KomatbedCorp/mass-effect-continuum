@@ -27,6 +27,150 @@
     "notes": "Publisher announcement, not full novel text."
   },
   {
+    "id": "SRC-ME3-EXTENDED-CUT",
+    "title": "BioWare: Mass Effect 3 Extended Cut release FAQ",
+    "url": "https://blog.bioware.com/2012/06/22/mass-effect-3-extended-cut-2/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "official public text",
+    "notes": "Explains expansion of ending paths and player-choice outcomes."
+  },
+  {
+    "id": "SRC-ME3-ENDINGS-RPGSITE",
+    "title": "ME3 endings guide, including Legendary Edition",
+    "url": "https://www.rpgsite.net/feature/11186-mass-effect-3-endings-guide-all-choices-military-strength-best-ending",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary account of released game",
+    "notes": "Use narrative outcome summary, not universal numeric thresholds."
+  },
+  {
+    "id": "SRC-ME3-ENDINGS-GR",
+    "title": "GamesRadar: Mass Effect 3 endings guide",
+    "url": "https://www.gamesradar.com/mass-effect-3-endings-effective-military-strength-ems/",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary account of released game",
+    "notes": "Corroboration; strength thresholds may vary with release."
+  },
+  {
+    "id": "SRC-ME3-EVENTS-RECAP",
+    "title": "Mass Effect Lore: Major Events",
+    "url": "https://www.masseffectlore.com/mass-effect-guide/major-events/",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary summary of published game",
+    "notes": "Cross-check ending outcomes and damage to relays; no primary replay."
+  },
+  {
+    "id": "SRC-TRILOGY-TIMELINE-PRIMA",
+    "title": "Prima: Mass Effect trilogy and Andromeda timeline",
+    "url": "https://primagames.com/eguides/mass-effect-andromeda-collectors-edition-eguide/introduction/mass-effect-trilogy-and-andromeda-timeline",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "published guide summary",
+    "notes": "In-universe chronology; not proof of exact order of optional missions."
+  },
+  {
+    "id": "SRC-TRILOGY-CHOICES-RPGSITE",
+    "title": "RPG Site: decisions across the trilogy",
+    "url": "https://www.rpgsite.net/feature/11112-mass-effect-choices-consequences-decisions-that-matter-across-the-trilogy",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary account of released games",
+    "notes": "Use only corroborated/explicit relevant passages. Guide incorrectly suggests Maelon can replace Mordin; not relied on for that."
+  },
+  {
+    "id": "SRC-ME3-TUCHANKA-PRIMA",
+    "title": "Prima: Cure the Genophage",
+    "url": "https://primagames.com/eguides/mass-effect-3-eguide/walkthrough/act-1/cure-the-genophage",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "published guide of game branches",
+    "notes": "Use Wrex/Wreav, Eve and Mordin branching; check exact Maelon data condition directly."
+  },
+  {
+    "id": "SRC-ME3-RANNOCH-GG",
+    "title": "Gamer Guides: Priority Rannoch outcomes",
+    "url": "https://www.gamerguides.com/mass-effect-3-legendary-edition/guide/choices/companions/priority-rannoch-quarian-or-geth/",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public indexed guide of game branches",
+    "notes": "Check exact dialogue conditions in owned game."
+  },
+  {
+    "id": "SRC-ME3-RANNOCH-FIGHTERS",
+    "title": "Gamer Guides: Rannoch Geth Fighter Squadrons",
+    "url": "https://www.gamerguides.com/mass-effect-3-legendary-edition/guide/choices/companions/complete-rannoch-geth-fighter-squadrons-or-not",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public guide of game branches",
+    "notes": "Required mission plus Tali/Legion survival; other prerequisites apply."
+  },
+  {
+    "id": "SRC-ME3-RELAY-CODEX",
+    "title": "ME3 codex: Mass Relays",
+    "url": "https://masseffectdb.wiki/mass-effect-3/codex/primary/technology/mass-relays",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "third-party transcription of published codex",
+    "notes": "Describes known relay technology in 2186; no intergalactic mechanism established."
+  },
+  {
+    "id": "SRC-ME3-GETH-FLEET",
+    "title": "ME3 war asset: Geth Fleet",
+    "url": "https://masseffectdb.wiki/mass-effect-3/war-assets/geth-fleet",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "third-party transcription of published war asset",
+    "notes": "Geth software controls multi-purpose fleet; not a postwar population count."
+  },
+  {
+    "id": "SRC-ME3-RACHNI-RPGSITE",
+    "title": "RPG Site: Rachni Queen / breeder choice",
+    "url": "https://www.rpgsite.net/feature/11220-mass-effect-3-rachni-queen-choice-what-to-do-with-the-queen-or-clone",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary guide",
+    "notes": "Distinguish surviving original queen from Reaper-created breeder."
+  },
+  {
+    "id": "SRC-ME2-COLLECTOR-BASE",
+    "title": "GamesRadar: ME2 endings",
+    "url": "https://www.gamesradar.com/mass-effect-2-endings/",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary guide",
+    "notes": "Base choice affects ME3 war assets; no guarantee of later regime."
+  },
+  {
+    "id": "SRC-ME2-SUICIDE-MISSION",
+    "title": "Game Informer: Suicide Mission guide",
+    "url": "https://gameinformer.com/guide/2021/06/06/mass-effect-legendary-edition-guide-suicide-mission-mass-effect-2",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary guide",
+    "notes": "Survival variable; not an exhaustive algorithm or verified whole roster."
+  },
+  {
+    "id": "SRC-ME3-LEVIATHAN-DIALOGUE",
+    "title": "Wikiquote: Catalyst dialogue conditional on meeting Leviathan",
+    "url": "https://en.wikiquote.org/wiki/Mass_Effect_3",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "third-party game dialogue excerpt",
+    "notes": "Use as scene locator only; verify in owned DLC and separate physical existence from player knowledge."
+  },
+  {
+    "id": "SRC-ME3-OMEGA-DEV",
+    "title": "BioWare: Creating Omega DLC",
+    "url": "https://blog.bioware.com/2012/11/30/dev-blog-creating-the-mass-effect-3-omega-dlc/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "official public developer article",
+    "notes": "Confirms political and moral themes of liberation; not postwar status."
+  },
+  {
     "id": "SRC-VALENTE-AMA",
     "title": "Cat Valente AMA, November 23 2026",
     "url": "https://www.reddit.com/r/masseffect/comments/1y35n8q/this_is_cat_valente_writer_of_mass_effect/",

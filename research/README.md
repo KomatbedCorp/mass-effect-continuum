@@ -4,7 +4,7 @@ This is a research index, not an alleged leaked script. Evidence is classified i
 
 ## Research tracks
 
-- **Shepard's trilogy and DLC:** map decisions, political and technological consequences; do not canonize one player's ending.
+- **Shepard's trilogy and DLC:** [Trilogy world-state matrix](trilogy-world-state-matrix.md) · [Polski](trilogy-world-state-matrix.pl.md) — proposed ending and decision consequences; no chosen ending.
 - **Mass Effect: Andromeda and Annihilation:** record Ryder's decisions, the Keelah Si’yah expedition, the Benefactor and unresolved arcs; distinguish novel's story from the arrival warning. Read legal copies before asserting detailed plot.
 - **N7 Day 2020–2025:** separate official observations from fan interpretations. The year inside a code is not necessarily a scene date.
 - **Mass Effect: Universe reporting:** preserve provenance of claims; publications repeating Dantics are not independent sources. Developer comments describe a work in progress, not the final story.
