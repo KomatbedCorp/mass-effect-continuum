@@ -32,5 +32,73 @@
     "nexus",
     "angara",
     "unknown"
+  ],
+  "me1_council": [
+    "saved",
+    "sacrificed",
+    "unknown"
+  ],
+  "me1_rachni": [
+    "spared",
+    "killed",
+    "unknown"
+  ],
+  "me2_collector_base": [
+    "destroyed",
+    "preserved",
+    "unknown"
+  ],
+  "me2_maelon_data": [
+    "retained",
+    "destroyed",
+    "unavailable",
+    "unknown"
+  ],
+  "tuchanka_leader": [
+    "wrex",
+    "wreav",
+    "unknown"
+  ],
+  "eve_fate": [
+    "alive",
+    "dead",
+    "unknown"
+  ],
+  "mordin_at_tuchanka": [
+    "present",
+    "absent",
+    "unknown"
+  ],
+  "mordin_sabotage": [
+    "persuaded",
+    "stopped",
+    "not_applicable",
+    "unknown"
+  ],
+  "tali_at_rannoch": [
+    "present",
+    "absent",
+    "unknown"
+  ],
+  "legion_at_rannoch": [
+    "present",
+    "absent",
+    "unknown"
+  ],
+  "me3_rachni": [
+    "rescued",
+    "abandoned",
+    "not_completed",
+    "unknown"
+  ],
+  "leviathan_dlc": [
+    "completed",
+    "not_completed",
+    "unknown"
+  ],
+  "omega_dlc": [
+    "completed",
+    "not_completed",
+    "unknown"
   ]
 }
