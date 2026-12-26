@@ -1,1 +1,176 @@
-[]
+[
+  {
+    "id": "CHR-SHEPARD",
+    "name": "Commander Shepard",
+    "status": "proposed",
+    "conditions": {},
+    "states": [
+      {
+        "year": 2186,
+        "life": "dead",
+        "conditions": {
+          "me3_ending": "control"
+        },
+        "claim_ids": [
+          "CLM-ME3-CONTROL",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Biological person; separate construct not same state."
+      },
+      {
+        "year": 2186,
+        "life": "dead",
+        "conditions": {
+          "me3_ending": "synthesis"
+        },
+        "claim_ids": [
+          "CLM-ME3-SYNTHESIS",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Sacrifice."
+      },
+      {
+        "year": 2186,
+        "life": "dead",
+        "conditions": {
+          "me3_ending": "destroy",
+          "shepard_fate": "dead"
+        },
+        "claim_ids": [
+          "CLM-ME3-DESTROY-DEATH",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Destroy variant."
+      },
+      {
+        "year": 2186,
+        "life": "alive",
+        "conditions": {
+          "me3_ending": "destroy",
+          "shepard_fate": "survived"
+        },
+        "claim_ids": [
+          "CLM-ME3-DESTROY-BREATH",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Breathing scene only; recovery and later life not known."
+      }
+    ]
+  },
+  {
+    "id": "CHR-EDI",
+    "name": "EDI",
+    "status": "proposed",
+    "conditions": {},
+    "states": [
+      {
+        "year": 2186,
+        "life": "dead",
+        "conditions": {
+          "me3_ending": "destroy"
+        },
+        "claim_ids": [
+          "CLM-ME3-DESTROY-SYNTHETICS",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Crucible outcome; no presumed backup restoration."
+      },
+      {
+        "year": 2186,
+        "life": "alive",
+        "conditions": {
+          "me3_ending": "synthesis"
+        },
+        "claim_ids": [
+          "CLM-ME3-SYNTHESIS-REAPERS",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Narrator of branch; no later lifespan asserted."
+      }
+    ]
+  },
+  {
+    "id": "CHR-TALI",
+    "name": "Tali'Zorah",
+    "status": "proposed",
+    "conditions": {},
+    "states": [
+      {
+        "year": 2186,
+        "life": "dead",
+        "conditions": {
+          "rannoch": "geth",
+          "tali_at_rannoch": "present"
+        },
+        "claim_ids": [
+          "CLM-ME3-TALI-GETH",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Rannoch outcome only."
+      }
+    ]
+  },
+  {
+    "id": "CHR-LEGION",
+    "name": "Legion",
+    "status": "proposed",
+    "conditions": {},
+    "states": [
+      {
+        "year": 2186,
+        "life": "dead",
+        "conditions": {
+          "rannoch": "peace",
+          "legion_at_rannoch": "present"
+        },
+        "claim_ids": [
+          "CLM-ME3-LEGION-PEACE",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Sacrifice; program lineage not personal continuity."
+      }
+    ]
+  },
+  {
+    "id": "CHR-WREX",
+    "name": "Urdnot Wrex",
+    "status": "proposed",
+    "conditions": {},
+    "states": [
+      {
+        "year": 2186,
+        "life": "dead",
+        "conditions": {
+          "genophage": "sabotaged",
+          "tuchanka_leader": "wrex"
+        },
+        "claim_ids": [
+          "CLM-ME3-WREX-SABOTAGE",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Later confrontation in this branch."
+      }
+    ]
+  },
+  {
+    "id": "CHR-MORDIN",
+    "name": "Mordin Solus",
+    "status": "proposed",
+    "conditions": {},
+    "states": [
+      {
+        "year": 2186,
+        "life": "dead",
+        "conditions": {
+          "genophage": "cured",
+          "mordin_at_tuchanka": "present"
+        },
+        "claim_ids": [
+          "CLM-ME3-MORDIN-CURE",
+          "CLM-TRILOGY-2186"
+        ],
+        "notes": "Tuchanka sacrifice."
+      }
+    ]
+  }
+]
