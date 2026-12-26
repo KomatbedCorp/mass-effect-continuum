@@ -5,10 +5,10 @@
 Status: proposed
 Date: 2026-12-24
 Owner: @Komatbed
-Related issue / PR: evidence in [PR #5](https://github.com/KomatbedCorp/mass-effect-continuum/pull/5), [PR #7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) and [PR #9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9), all unmerged
+Related issue / PR: evidence in [PR #5](https://github.com/KomatbedCorp/mass-effect-continuum/pull/5), [PR #7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) and [PR #9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9)
 Supersedes: none
 
-**Spoilers for the whole trilogy.** The maintainer chose Model A on 2026-12-24. The record stays `proposed` until this PR is reviewed and the evidence it cites is on main.
+**Spoilers for the whole trilogy.** The maintainer chose Model A on 2026-12-24. The record stays `proposed` until editorial acceptance.
 
 ## Question and constraints
 
@@ -21,7 +21,7 @@ Constraints already in the [constitution](../governance/constitution.md): choice
 
 ## Evidence and IDs (K/O/T/R/H/F)
 
-The IDs below live in the open PRs, not yet on main. All are `proposed` and rest on transcripts, guides or press reports, not on a fresh playthrough.
+The IDs below come from PRs #5, #7 and #9. All are `proposed` and rest on transcripts, guides or press reports, not on a fresh playthrough.
 
 | Finding | IDs |
 |---|---|
@@ -115,7 +115,7 @@ These are starting points for discussion (F), not approved plots.
 - **`genophage` and Tuchanka leadership:** cured under Wrex in all versions (ADR-0002).
 - **`shepard_fate`:** biological Shepard is dead in Control and Synthesis. In Destroy he survives the war (ADR-0002).
 - **Relays:** Reapers can help rebuild in Control and Synthesis. In Destroy the work needs other resources and probably more time.
-- **Andromeda:** no effect of the Crucible is assumed there. Ryder's choices remain open.
+- **Andromeda:** no effect of the Crucible is assumed there. ADR-0002 lists Ryder's choices.
 
 ## Affected events, characters, mysteries and public descriptions
 
@@ -126,13 +126,13 @@ These are starting points for discussion (F), not approved plots.
 ## Migration plan and unresolved questions
 
 1. The maintainer confirms or changes the proposed scope, including the place of Refusal.
-2. PRs #5, #7 and #9 are reviewed, so that the evidence cited here is on main before this ADR becomes `accepted`.
+2. PRs #5, #7 and #9 are merged. Their claims remain proposals.
 3. Done: the maintainer accepted the shared canon and the era in [ADR-0002](0002-shared-game-canon.md).
 4. The maintainer reviews the [proposed outlines](../story/outlines.md), and has chosen to begin with Control. Its [scene plan](../story/control-scenes.md) awaits review.
 5. A later change of model requires a superseding ADR.
 
-Unresolved: whether all versions share an era and a protagonist, and how far damage to synthetic life reached beyond the known casualties.
+Unresolved: whether all versions share a protagonist, and how far damage to synthetic life reached beyond the known casualties.
 
 ## Human approval (PR link and reviewer)
 
-The maintainer chose the model on 2026-12-24. Approval of the proposed scope and of this PR is pending.
+The maintainer chose the model on 2026-12-24. The proposed scope awaits editorial approval.

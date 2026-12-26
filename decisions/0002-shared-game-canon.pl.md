@@ -5,10 +5,10 @@
 Status: propozycja (proposed)
 Data: 2026-12-24
 Właściciel decyzji: @Komatbed
-Powiązane: opiera się na [ADR-0001](0001-me3-ending-model.pl.md); dowody w [PR 7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) i [PR 9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9), oba niescalone
+Powiązane: opiera się na [ADR-0001](0001-me3-ending-model.pl.md); dowody w [PR 7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) i [PR 9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9)
 Zastępuje: wcześniejszy, nigdy niescalony szkic tej decyzji, w którym każda wersja miała własne wyniki Rannoch i genofagium
 
-**Spoilery z całej serii.** Opiekun projektu wybrał jedną wspólną historię 24 grudnia 2026 i wypełnił formularz obejmujący 127 decyzji. Dokument zachowuje status `proposed`, dopóki ten PR nie przejdzie recenzji.
+**Spoilery z całej serii.** Opiekun projektu wybrał jedną wspólną historię 24 grudnia 2026 i wypełnił formularz obejmujący 127 decyzji. Dokument zachowuje status `proposed` do zatwierdzenia redakcyjnego.
 
 ## Pytanie i ograniczenia
 
@@ -72,15 +72,15 @@ Formularz nie wykrył bezpośrednich sprzeczności. Dwie kwestie, których nie m
 
 ## Zmiany w projekcie
 
-- Dochodzi plik `data/shared-canon.json`. Obecny program kontrolny jeszcze go nie sprawdza.
+- Dochodzi plik `data/shared-canon.json`. Testy sprawdzają unikalność identyfikatorów wyborów, zgodność wartości ze znanymi wymiarami stanu świata i los Sheparda w każdym zakończeniu. Nadal trzeba sprawdzić, czy cały zestaw jest możliwy w jednej rozgrywce.
 - Trzeba było zmienić zarysy Kontroli i Syntezy. Zobacz [zarysy](../story/outlines.pl.md).
 - Zapisy o innych wynikach zostają, bo opisują gry.
 
 ## Dalsze kroki i otwarte pytania
 
-1. Gdy PR 7 trafi na main, decyzje trzeba powiązać z jego wymiarami stanu świata i objąć nowy plik kontrolą.
+1. Powiązać decyzje z wymiarami stanu świata z PR #7 i objąć nowy plik kontrolą.
 2. Zanim pojawi się żyjący świadek wojny, potrzebne są źródła o długości życia asari i krogan.
 
 ## Zatwierdzenie przez człowieka
 
-Opiekun projektu podał decyzje 24 grudnia 2026. Tego samego dnia przyjął odpowiedzi zostawione Claude’owi, epokę i zwykłą długość życia Sheparda po Zniszczeniu. Zatwierdzenie tego PR-a jeszcze oczekuje.
+Opiekun projektu podał decyzje 24 grudnia 2026. Tego samego dnia przyjął odpowiedzi zostawione Claude’owi, epokę i zwykłą długość życia Sheparda po Zniszczeniu. ADR czeka na formalne zatwierdzenie.

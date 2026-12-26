@@ -5,10 +5,10 @@
 Status: proposed
 Date: 2026-12-24
 Owner: @Komatbed
-Related issue / PR: builds on [ADR-0001](0001-me3-ending-model.md); evidence in [PR #7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) and [PR #9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9), both unmerged
+Related issue / PR: builds on [ADR-0001](0001-me3-ending-model.md); evidence in [PR #7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) and [PR #9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9)
 Supersedes: an earlier draft of this ADR, never merged, which gave each version its own Rannoch and genophage outcomes
 
-**Spoilers for the whole series.** The maintainer chose one shared history on 2026-12-24 and answered a form covering 127 choices. The record stays `proposed` until this PR is reviewed.
+**Spoilers for the whole series.** The maintainer chose one shared history on 2026-12-24 and answered a form covering 127 choices. The record stays `proposed` until editorial acceptance.
 
 ## Question and constraints
 
@@ -72,15 +72,15 @@ The form found no direct conflicts. The maintainer then settled the two points i
 
 ## Affected events, characters, mysteries and public descriptions
 
-- Adds `data/shared-canon.json`. The current checker does not validate this file.
+- Adds `data/shared-canon.json`. Unit tests check unique choice IDs, matching world-state values and the conditional fate of Shepard. Full playthrough compatibility still needs review.
 - The Control and Synthesis outlines had to change. See [the outlines](../story/outlines.md).
 - Existing records about other outcomes stay, since they describe the games.
 
 ## Migration plan and unresolved questions
 
-1. After PR #7 is on main, map the choices to its world-state dimensions and extend the checker to this file.
+1. Map the choices to the world-state dimensions from PR #7 and extend the checker to this file.
 2. Add source records for asari and krogan lifespans before any living witness of the war appears.
 
 ## Human approval (PR link and reviewer)
 
-The maintainer supplied the choices on 2026-12-24. The same day they accepted the delegated answers, the era and Shepard's natural lifespan after Destroy. Approval of this PR is pending.
+The maintainer supplied the choices on 2026-12-24. The same day they accepted the delegated answers, the era and Shepard's natural lifespan after Destroy. Formal acceptance of this ADR is pending.

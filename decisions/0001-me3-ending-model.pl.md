@@ -5,10 +5,10 @@
 Status: propozycja (proposed)
 Data: 2026-12-24
 Właściciel decyzji: @Komatbed
-Powiązane PR-y: dowody w [PR 5](https://github.com/KomatbedCorp/mass-effect-continuum/pull/5), [PR 7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) i [PR 9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9), wszystkie jeszcze niescalone
+Powiązane PR-y: dowody w [PR 5](https://github.com/KomatbedCorp/mass-effect-continuum/pull/5), [PR 7](https://github.com/KomatbedCorp/mass-effect-continuum/pull/7) i [PR 9](https://github.com/KomatbedCorp/mass-effect-continuum/pull/9)
 Zastępuje: nic
 
-**Spoilery z całej trylogii.** Opiekun projektu wybrał model A 24 grudnia 2026. Dokument zachowuje status `proposed`, dopóki ten PR nie przejdzie recenzji, a cytowane dowody nie trafią na main.
+**Spoilery z całej trylogii.** Opiekun projektu wybrał model A 24 grudnia 2026. Dokument zachowuje status `proposed` do zatwierdzenia redakcyjnego.
 
 ## Pytanie i ograniczenia
 
@@ -21,7 +21,7 @@ Ograniczenia wynikają z [konstytucji](../governance/constitution.md): wybory mu
 
 ## Dowody i identyfikatory
 
-Poniższe identyfikatory są w otwartych PR-ach, a nie na main. Wszystkie mają status `proposed` i opierają się na transkrypcjach, poradnikach lub doniesieniach prasy, a nie na ponownym przejściu gry.
+Poniższe identyfikatory pochodzą z PR-ów #5, #7 i #9. Wszystkie mają status `proposed` i opierają się na transkrypcjach, poradnikach lub doniesieniach prasy, a nie na ponownym przejściu gry.
 
 | Ustalenie | Identyfikatory |
 |---|---|
@@ -115,7 +115,7 @@ To punkty wyjścia do rozmowy (F), a nie zatwierdzone fabuły.
 - **`genophage` i przywództwo na Tuchance:** wyleczone pod wodzą Wrexa we wszystkich wersjach (ADR-0002).
 - **`shepard_fate`:** w Kontroli i Syntezie biologiczne życie Sheparda się kończy. W Zniszczeniu przeżywa wojnę (ADR-0002).
 - **Przekaźniki:** w Kontroli i Syntezie Żniwiarze mogą pomóc w odbudowie. W Zniszczeniu potrzeba innych zasobów i prawdopodobnie więcej czasu.
-- **Andromeda:** nie zakładamy tam żadnego działania Tygla. Decyzje Rydera pozostają otwarte.
+- **Andromeda:** nie zakładamy tam żadnego działania Tygla. Decyzje Rydera opisuje ADR-0002.
 
 ## Zmiany w projekcie
 
@@ -126,13 +126,13 @@ To punkty wyjścia do rozmowy (F), a nie zatwierdzone fabuły.
 ## Dalsze kroki i otwarte pytania
 
 1. Opiekun projektu potwierdza lub zmienia proponowany zakres, w tym miejsce Odmowy.
-2. PR-y 5, 7 i 9 przechodzą recenzję, żeby cytowane dowody były na main, zanim ta decyzja dostanie status `accepted`.
+2. PR-y #5, #7 i #9 zostały scalone. Twierdzenia zachowują status propozycji.
 3. Gotowe: opiekun projektu przyjął wspólny kanon i epokę w [ADR-0002](0002-shared-game-canon.pl.md).
 4. Opiekun projektu ocenia [proponowane zarysy](../story/outlines.pl.md), a na początek wybrał Kontrolę. Jej [plan scen](../story/control-scenes.pl.md) czeka na ocenę.
 5. Późniejsza zmiana modelu wymaga nowej decyzji zastępującej tę.
 
-Otwarte pozostaje, czy wszystkie wersje mają wspólną epokę i bohatera oraz jak daleko poza znane ofiary sięgnęły zniszczenia życia syntetycznego.
+Otwarte pozostaje, czy wszystkie wersje mają wspólnego bohatera oraz jak daleko poza znane ofiary sięgnęły zniszczenia życia syntetycznego.
 
 ## Zatwierdzenie przez człowieka
 
-Opiekun projektu wybrał model 24 grudnia 2026. Zatwierdzenie proponowanego zakresu i tego PR-a jeszcze oczekuje.
+Opiekun projektu wybrał model 24 grudnia 2026. Proponowany zakres czeka na zatwierdzenie redakcyjne.

@@ -3,7 +3,7 @@
   "decision": "ADR-0002",
   "date": "2026-12-24",
   "kind": "F",
-  "notes": "Choices from the games shared by all Continuum versions. decided_by \"maintainer\" comes from the maintainer's form answers; \"proposal_accepted\" fills a question the maintainer delegated and then accepted. The ME3 ending is deliberately absent.",
+  "notes": "Choices from the games shared by all Continuum versions. decided_by \"maintainer\" comes from the maintainer's form answers; \"proposal_accepted\" fills a question the maintainer delegated and then accepted. The ME3 ending is deliberately absent. Apply a choice only when its conditions match. The survival answer concerns Destroy only. ADR-0001 specifies biological death in Control and Synthesis.",
   "choices": [
     {
       "id": "shepard_gender",
@@ -483,7 +483,10 @@
     {
       "id": "shepard_fate",
       "value": "survived",
-      "decided_by": "maintainer"
+      "decided_by": "maintainer",
+      "conditions": {
+        "me3_ending": "destroy"
+      }
     },
     {
       "id": "ryder",
@@ -639,6 +642,24 @@
       "id": "mea_romance",
       "value": "peebee",
       "decided_by": "maintainer"
+    }
+  ],
+  "ending_consequences": [
+    {
+      "id": "shepard_fate",
+      "value": "dead",
+      "conditions": {
+        "me3_ending": "control"
+      },
+      "decision": "ADR-0001"
+    },
+    {
+      "id": "shepard_fate",
+      "value": "dead",
+      "conditions": {
+        "me3_ending": "synthesis"
+      },
+      "decision": "ADR-0001"
     }
   ]
 }
