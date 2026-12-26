@@ -1,5 +1,7 @@
 # Repository instructions — Mass Effect: Continuum
 
+These instructions apply to every model and tool, including research, drafting, translation, review and delegated work. Read once per revision before starting. Share the relevant constraints with each delegate. On resumption check for updates. Keep the rules here and other entry points as pointers only.
+
 This is a non-commercial literary fan project, not the development of a playable Mass Effect game.
 
 ## Authority
