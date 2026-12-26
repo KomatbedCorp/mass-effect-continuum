@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "id": "EVT-INITIATIVE-PLANNING",
+    "title": "Initiative planning begins",
+    "start_year": 2172,
+    "end_year": 2172,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-INITIATIVE-2172"
+    ],
+    "depends_on": [],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-INITIATIVE-INVESTMENT",
+    "title": "New investment, early 2180s (exact date unknown)",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-FUNDING-EARLY-2180S"
+    ],
+    "depends_on": [
+      "EVT-INITIATIVE-PLANNING"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-NEXUS-DEPARTURE",
+    "title": "Garson departs aboard the Nexus",
+    "start_year": 2185,
+    "end_year": 2185,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-GARSON-DEPARTURE"
+    ],
+    "depends_on": [
+      "EVT-INITIATIVE-INVESTMENT"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-QUARIAN-TECHNICAL-DELAY",
+    "title": "Technical delay reported before the first wave departs",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-ARK-DELAY"
+    ],
+    "depends_on": [],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-GARSON-DEATH",
+    "title": "Garson killed upon Nexus arrival",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-GARSON-MURDER"
+    ],
+    "depends_on": [
+      "EVT-NEXUS-DEPARTURE"
+    ],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-ARK-DISEASE-CRISIS",
+    "title": "Disease crisis during the Quarian ark voyage",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-ARK-NOVEL-PREMISE"
+    ],
+    "depends_on": [],
+    "conditions": {}
+  },
+  {
+    "id": "EVT-ARK-WARNING",
+    "title": "Quarian ark warning becomes available in MEA postgame",
+    "start_year": null,
+    "end_year": null,
+    "status": "proposed",
+    "claim_ids": [
+      "CLM-ARK-POSTGAME-WARNING"
+    ],
+    "depends_on": [],
+    "conditions": {}
+  }
+]

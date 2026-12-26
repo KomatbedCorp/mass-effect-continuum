@@ -43,5 +43,104 @@
     "accessed": "2026-12-24",
     "access_mode": "secondary report",
     "notes": "Not independent verification of Dantics's claimed role."
+  },
+  {
+    "id": "SRC-MEA-INITIATIVE",
+    "title": "MEA Codex: The Andromeda Initiative",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/the-andromeda-initiative",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public codex transcription on third-party host",
+    "notes": "Published game content as transcribed; check entries and unlocking conditions in owned game."
+  },
+  {
+    "id": "SRC-MEA-GARSON",
+    "title": "MEA Codex: Jien Garson",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/andromeda-initiative-jien-garson",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public codex transcription on third-party host",
+    "notes": "Initial and later codex states differ. Later entries revise initial account."
+  },
+  {
+    "id": "SRC-MEA-CHARTING",
+    "title": "MEA Codex: Technology: Charting Andromeda",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/technology-charting-andromeda",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public codex transcription on third-party host",
+    "notes": "Quarian testimony about geth array; motive not known."
+  },
+  {
+    "id": "SRC-MEA-NEXUS-DIALOGUE",
+    "title": "MEA Nexus Reunion: Tann dialogue",
+    "url": "https://www.masseffectlore.com/transcriptsfiles/mea/MEA-NEXUSREUNION-ADS2.pdf#page=6",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "third-party game dialogue transcription, indexed excerpt",
+    "notes": "Relevant dialogue: missing arks and pre-departure technical delay."
+  },
+  {
+    "id": "SRC-ME3-BROKER-ASSET",
+    "title": "ME3 War Asset: Shadow Broker Support Team",
+    "url": "https://masseffectdb.wiki/mass-effect-3/war-assets/shadow-broker-support-team",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public war asset transcription on third-party host",
+    "notes": "Describes Liara's logistics and network; not evidence of earlier Initiative funding."
+  },
+  {
+    "id": "SRC-ANNIHILATION-PUBLISHER",
+    "title": "Publisher catalogue: Mass Effect: Annihilation",
+    "url": "https://www.penguinrandomhouse.com/books/546916/mass-effect-annihilation-by-catherynne-m-valente/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "public official catalogue synopsis",
+    "notes": "Premise and relative time; not complete novel."
+  },
+  {
+    "id": "SRC-GAMBLE-2017",
+    "title": "Michael Gamble interview on Andromeda's unresolved story",
+    "url": "https://www.forbes.com/sites/insertcoin/2017/03/25/mass-effect-andromedas-producer-talks-me-through-the-endings-loose-threads/",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "public indexed interview text",
+    "notes": "Gamble discusses intended unresolved threads; interviewer speculation distinguished from answers."
+  },
+  {
+    "id": "SRC-MEA-UPDATE-110",
+    "title": "EA staff forum reproduction of developer update 1.10",
+    "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-de/re-mass-effect-andromeda--aufgabe-kadaras-l%C3%B6segeld-bug/9112259",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "public EA staff repost of studio statement",
+    "notes": "No planned subsequent single-player updates; corroborated by contemporaneous PC Gamer coverage."
+  },
+  {
+    "id": "SRC-MEA-ARK-WARNING",
+    "title": "MEA postgame: missing Quarian ark warning",
+    "url": "https://www.youtube.com/watch?v=sfRB4fR1MSM",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "indexed title of public gameplay capture; secondary walkthrough corroboration",
+    "notes": "Game scene locator; actual video not watched in this audit. Verify exact wording and speaker in owned game."
+  },
+  {
+    "id": "SRC-MEA-ARK-COVERAGE",
+    "title": "Andromeda unresolved ending questions",
+    "url": "https://www.windowscentral.com/mass-effect-andromeda-biggest-mysteries",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public secondary account of published game scene",
+    "notes": "Corroborates warning to stay away, not its author's fan interpretations. Do not rely on article species list."
+  },
+  {
+    "id": "SRC-ME2-BROKER-RECAP",
+    "title": "Liara T'Soni: plot recap of ME2 and ME3",
+    "url": "https://en.wikipedia.org/wiki/Liara_T%27Soni",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary account of published game story",
+    "notes": "Locator only; verify takeover scene and conditional details directly in ME2/ME3."
   }
 ]
