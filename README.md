@@ -1,6 +1,6 @@
 # Mass Effect: Continuum — unofficial Mass Effect 5 fan story
 
-[Polski](README.pl.md) · [Research](research/README.md) · [Story roadmap](story/README.md) · [Contribute](CONTRIBUTING.md)
+[Polski](README.pl.md) · [Research](research/README.md) · [Story roadmap](story/README.md) · [Contribute](CONTRIBUTING.md) · [Instructions for all AI agents](AGENTS.md)
 
 **Mass Effect: Continuum** is an independent, non-commercial fan-written narrative project imagining a successor to the Mass Effect trilogy and Mass Effect: Andromeda. It is not a game, mod, official sequel, leaked script, or revival of BioWare's cancelled Mass Effect: Universe.
 
