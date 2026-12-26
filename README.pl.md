@@ -1,6 +1,6 @@
 # Mass Effect: Continuum — fanowska fabuła Mass Effect 5
 
-[English](README.md) · [Research](research/README.md) · [Plan fabuły](story/README.md) · [Zasady współpracy](CONTRIBUTING.md)
+[English](README.md) · [Research](research/README.md) · [Plan fabuły](story/README.md) · [Zasady współpracy](CONTRIBUTING.md) · [Instrukcje dla wszystkich agentów AI](AGENTS.md)
 
 Mass Effect: Continuum to niezależny, niekomercyjny projekt literacki fanów, opracowujący potencjalną kontynuację trylogii Mass Effect oraz Mass Effect: Andromeda. Nie jest grą, modem, oficjalnym sequelem ani próbą udostępnienia scenariusza anulowanego Mass Effect: Universe.
 

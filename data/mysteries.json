@@ -3,7 +3,52 @@
     "id": "MYS-BENEFACTOR",
     "title": "The Benefactor of the Andromeda Initiative",
     "setup_claim_ids": [
+      "CLM-GARSON-FUNDING",
       "CLM-BENEFACTOR"
+    ],
+    "clue_claim_ids": [
+      "CLM-FUNDING-EARLY-2180S",
+      "CLM-REAPER-CONTINGENCY",
+      "CLM-GETH-ARRAY",
+      "CLM-BENEFACTOR-INTENT"
+    ],
+    "payoff_event_id": null,
+    "status": "proposed",
+    "conditions": {}
+  },
+  {
+    "id": "MYS-GARSON-MURDER",
+    "title": "Who killed Jien Garson and why?",
+    "setup_claim_ids": [
+      "CLM-GARSON-MURDER"
+    ],
+    "clue_claim_ids": [
+      "CLM-GARSON-FUNDING",
+      "CLM-REAPER-CONTINGENCY"
+    ],
+    "payoff_event_id": null,
+    "status": "proposed",
+    "conditions": {}
+  },
+  {
+    "id": "MYS-ARK-ARRIVAL",
+    "title": "What is the fate of the Quarian ark at its arrival?",
+    "setup_claim_ids": [
+      "CLM-ARK-POSTGAME-WARNING"
+    ],
+    "clue_claim_ids": [
+      "CLM-ARK-DELAY",
+      "CLM-ARK-NOVEL-PREMISE"
+    ],
+    "payoff_event_id": null,
+    "status": "proposed",
+    "conditions": {}
+  },
+  {
+    "id": "MYS-N7-DISTRESS",
+    "title": "Who sent the N7 2023 Andromeda distress signal?",
+    "setup_claim_ids": [
+      "CLM-DISTRESS"
     ],
     "clue_claim_ids": [],
     "payoff_event_id": null,

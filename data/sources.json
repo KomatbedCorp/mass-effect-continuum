@@ -1,5 +1,185 @@
 [
   {
+    "id": "SRC-N7-2020-ANNOUNCE",
+    "title": "BioWare: Happy N7 Day 2020",
+    "url": "https://blog.bioware.com/2020/11/07/happy-n7-day-4/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "official public text",
+    "notes": "Announcement of early work and Legendary Edition."
+  },
+  {
+    "id": "SRC-TGA-2020",
+    "title": "Official December 2020 teaser",
+    "url": "https://www.youtube.com/watch?v=Lg-Ctg6k_Ao",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "verified channel description; visual content via press account",
+    "notes": "Not independently replayed in this audit."
+  },
+  {
+    "id": "SRC-TGA-2020-COVERAGE",
+    "title": "TechRadar: December 2020 teaser description",
+    "url": "https://www.techradar.com/news/the-new-mass-effect-trailer-could-be-the-first-sign-of-a-true-mass-effect-4",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary description of official promotion",
+    "notes": "Use for visual observation only, not author's interpretation."
+  },
+  {
+    "id": "SRC-GAMBLE-2020-GALAXIES",
+    "title": "Gamble's December 2020 comments on two galaxies, reported by GamingBolt",
+    "url": "https://gamingbolt.com/mass-effect-4-might-not-be-abandoning-the-andromeda-story-project-director-hints",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "public report quoting developer tweets",
+    "notes": "Original tweets not independently opened; intentional framing, no mechanism."
+  },
+  {
+    "id": "SRC-N7-2021-POSTER",
+    "title": "N7 2021 official social post as embedded by VGC",
+    "url": "https://www.videogameschronicle.com/news/mass-effect-4s-latest-artwork-teases-return-of-the-geth/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "contemporary press report with official social post",
+    "notes": "Geth-like crater is visual interpretation; identity and survival not confirmed."
+  },
+  {
+    "id": "SRC-N7-2022-BLOG",
+    "title": "EA: N7 Day 2022",
+    "url": "https://www.ea.com/games/mass-effect/news/n7-day-2022",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "official public text",
+    "notes": "Development status and intercepted transmission."
+  },
+  {
+    "id": "SRC-N7-2022-TRANSMISSION",
+    "title": "Game Informer: N7 2022 clip and cleaned audio",
+    "url": "https://gameinformer.com/2022/11/07/update-bioware-teases-next-mass-effect-with-clue-filled-video-clip-for-n7-day-hidden",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary transcription and reporting of official promotion",
+    "notes": "Original audio/frames not independently examined; independent sources repeat same clip."
+  },
+  {
+    "id": "SRC-GAMBLE-2022-MERCH",
+    "title": "Gamble correction of erroneous lithograph description",
+    "url": "https://www.gamesradar.com/new-mass-effect-5-merch-accidentally-mentions-commander-shepard-before-being-pulled/",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "public press report quoting developer correction",
+    "notes": "Store copy explicitly corrected; does not itself rule out any possible role for Shepard."
+  },
+  {
+    "id": "SRC-N7-2023-BLOG",
+    "title": "EA: N7 Day 2023 (Polish edition)",
+    "url": "https://www.ea.com/pl/games/mass-effect/mass-effect-legendary-edition/news/n7-day-2023",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "official public text",
+    "notes": "Gamble's questions about endings, characters and galaxies; numerical substitutions in promotional copy."
+  },
+  {
+    "id": "SRC-N7-2023-CLIPS",
+    "title": "GamesRadar: N7 2023 teaser sequence",
+    "url": "https://www.gamesradar.com/mass-effect-5-epsilon-teaser/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "contemporary description of official promotion",
+    "notes": "Three clips and access codes; not independently replayed."
+  },
+  {
+    "id": "SRC-N7-2023-ART",
+    "title": "Hitmarker: N7 2023 artwork report",
+    "url": "https://hitmarker.net/news/bioware-releases-new-teaser-for-the-next-mass-effect-514678",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary reporting on official artwork",
+    "notes": "Possible Angara and geth identified by reporter, not official species identification."
+  },
+  {
+    "id": "SRC-N7-2023-NAMES",
+    "title": "GamesRadar: interpretation of N7 2023 code names",
+    "url": "https://www.gamesradar.com/figuring-out-what-the-n7-day-2023-teaser-means-for-mass-effect-5-is-sending-my-fan-theory-brain-into-overdrive/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary report relating teaser labels to earlier development titles",
+    "notes": "Book passage not independently inspected; do not treat code labels as game title."
+  },
+  {
+    "id": "SRC-RUMOR-2023-LOCATIONS",
+    "title": "GRYOnline: Corden report about smaller locations",
+    "url": "https://www.gry-online.pl/newsroom/mass-effect-5-mial-oferowac-otwarty-swiat-ale-bioware-zmienilo-zd/z826826",
+    "kind": "R",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary report of journalist's claim",
+    "notes": "Gameplay scope only; original podcast not checked."
+  },
+  {
+    "id": "SRC-N7-2024",
+    "title": "BioWare: N7 Day 2024",
+    "url": "https://blog.bioware.com/2024/11/07/n7-day-2024/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "official public text",
+    "notes": "Lighter celebration following Veilguard; no plot revelation in article."
+  },
+  {
+    "id": "SRC-N7-2025-BLOG",
+    "title": "EA: N7 Day 2025",
+    "url": "https://careers.ea.com/games/mass-effect/news/n7-day-2025",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "official public text",
+    "notes": "At this date game in development; separate TV series after trilogy, not Shepard retelling."
+  },
+  {
+    "id": "SRC-EA-2026-CLOSURE",
+    "title": "EA: BioWare Update, October 21 2026",
+    "url": "https://www.ea.com/news/bioware-update",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "official public studio statement",
+    "notes": "Confirms studio closure and end of development of then-current Mass Effect project; no disclosed narrative details."
+  },
+  {
+    "id": "SRC-UNIVERSE-TRAILER-REPORT",
+    "title": "Gematsu: report on leaked pre-production concept trailer",
+    "url": "https://www.gematsu.com/2026/10/rumor-canceled-mass-effect-universe-trailer-leaked",
+    "kind": "R",
+    "accessed": "2026-12-24",
+    "access_mode": "public journalism; no raw leak downloaded",
+    "notes": "Reports journalist corroboration of authenticity, not publisher authentication or final story."
+  },
+  {
+    "id": "SRC-DANTICS-KOTAKU",
+    "title": "Kotaku: Dantics account and unnamed corroborating source",
+    "url": "https://kotaku.com/mass-effect-5-universe-canon-ending-me3-shepard-2000749116",
+    "kind": "R",
+    "accessed": "2026-12-24",
+    "access_mode": "public secondary report",
+    "notes": "Same Dantics origin as PC Gamer; Kotaku reports separate unnamed source supports account, role not verified."
+  },
+  {
+    "id": "SRC-TOUTAIN-2026",
+    "title": "PC Gamer: Romain Toutain on choice-dependent timelines",
+    "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-5-would-have-let-players-generate-alternate-timelines-based-on-their-choices-in-previous-games-according-to-the-series-technical-director/",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary report of French livestream and translated clip",
+    "notes": "Original full stream not independently reviewed; simplified description and caveat."
+  },
+  {
+    "id": "SRC-VALENTE-2026-N7",
+    "title": "Cat Valente: Yes, Virginia, This Unit Has a Soul",
+    "url": "https://catvalente.substack.com/p/yes-virginia-this-unit-has-a-soul",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "primary public author essay",
+    "notes": "Personal account of writing work, limits on disclosure; not plot material."
+  },
+  {
     "id": "SRC-N7-2023",
     "title": "EA forum: First Packet Intercepted",
     "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-en/first-packet-intercepted-/9165184",
@@ -187,5 +367,104 @@
     "accessed": "2026-12-24",
     "access_mode": "secondary report",
     "notes": "Not independent verification of Dantics's claimed role."
+  },
+  {
+    "id": "SRC-MEA-INITIATIVE",
+    "title": "MEA Codex: The Andromeda Initiative",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/the-andromeda-initiative",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public codex transcription on third-party host",
+    "notes": "Published game content as transcribed; check entries and unlocking conditions in owned game."
+  },
+  {
+    "id": "SRC-MEA-GARSON",
+    "title": "MEA Codex: Jien Garson",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/andromeda-initiative-jien-garson",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public codex transcription on third-party host",
+    "notes": "Initial and later codex states differ. Later entries revise initial account."
+  },
+  {
+    "id": "SRC-MEA-CHARTING",
+    "title": "MEA Codex: Technology: Charting Andromeda",
+    "url": "https://masseffectdb.wiki/mass-effect-andromeda/codex/technology-charting-andromeda",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public codex transcription on third-party host",
+    "notes": "Quarian testimony about geth array; motive not known."
+  },
+  {
+    "id": "SRC-MEA-NEXUS-DIALOGUE",
+    "title": "MEA Nexus Reunion: Tann dialogue",
+    "url": "https://www.masseffectlore.com/transcriptsfiles/mea/MEA-NEXUSREUNION-ADS2.pdf#page=6",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "third-party game dialogue transcription, indexed excerpt",
+    "notes": "Relevant dialogue: missing arks and pre-departure technical delay."
+  },
+  {
+    "id": "SRC-ME3-BROKER-ASSET",
+    "title": "ME3 War Asset: Shadow Broker Support Team",
+    "url": "https://masseffectdb.wiki/mass-effect-3/war-assets/shadow-broker-support-team",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public war asset transcription on third-party host",
+    "notes": "Describes Liara's logistics and network; not evidence of earlier Initiative funding."
+  },
+  {
+    "id": "SRC-ANNIHILATION-PUBLISHER",
+    "title": "Publisher catalogue: Mass Effect: Annihilation",
+    "url": "https://www.penguinrandomhouse.com/books/546916/mass-effect-annihilation-by-catherynne-m-valente/",
+    "kind": "O",
+    "accessed": "2026-12-24",
+    "access_mode": "public official catalogue synopsis",
+    "notes": "Premise and relative time; not complete novel."
+  },
+  {
+    "id": "SRC-GAMBLE-2017",
+    "title": "Michael Gamble interview on Andromeda's unresolved story",
+    "url": "https://www.forbes.com/sites/insertcoin/2017/03/25/mass-effect-andromedas-producer-talks-me-through-the-endings-loose-threads/",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "public indexed interview text",
+    "notes": "Gamble discusses intended unresolved threads; interviewer speculation distinguished from answers."
+  },
+  {
+    "id": "SRC-MEA-UPDATE-110",
+    "title": "EA staff forum reproduction of developer update 1.10",
+    "url": "https://forums.ea.com/discussions/mass-effect-franchise-discussion-de/re-mass-effect-andromeda--aufgabe-kadaras-l%C3%B6segeld-bug/9112259",
+    "kind": "T",
+    "accessed": "2026-12-24",
+    "access_mode": "public EA staff repost of studio statement",
+    "notes": "No planned subsequent single-player updates; corroborated by contemporaneous PC Gamer coverage."
+  },
+  {
+    "id": "SRC-MEA-ARK-WARNING",
+    "title": "MEA postgame: missing Quarian ark warning",
+    "url": "https://www.youtube.com/watch?v=sfRB4fR1MSM",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "indexed title of public gameplay capture; secondary walkthrough corroboration",
+    "notes": "Game scene locator; actual video not watched in this audit. Verify exact wording and speaker in owned game."
+  },
+  {
+    "id": "SRC-MEA-ARK-COVERAGE",
+    "title": "Andromeda unresolved ending questions",
+    "url": "https://www.windowscentral.com/mass-effect-andromeda-biggest-mysteries",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "public secondary account of published game scene",
+    "notes": "Corroborates warning to stay away, not its author's fan interpretations. Do not rely on article species list."
+  },
+  {
+    "id": "SRC-ME2-BROKER-RECAP",
+    "title": "Liara T'Soni: plot recap of ME2 and ME3",
+    "url": "https://en.wikipedia.org/wiki/Liara_T%27Soni",
+    "kind": "K",
+    "accessed": "2026-12-24",
+    "access_mode": "secondary account of published game story",
+    "notes": "Locator only; verify takeover scene and conditional details directly in ME2/ME3."
   }
 ]
