@@ -2,6 +2,10 @@
 
 This is a research index, not an alleged leaked script. Evidence is classified independently from story approval. Check [sources](../data/sources.json), [claims](../data/claims.json) and [continuity rules](../governance/continuity.md). Initial records are proposed pending human audit; more sources and primary-material verification are needed.
 
+## N7 Day and Universe catalogue
+
+- [N7 Day 2020–2026 and Mass Effect: Universe evidence catalogue](n7-universe-catalogue.md) · [Polski](n7-universe-catalogue.pl.md) — promotional clues, attributed testimony, reported leaks and unresolved conflicts; no approved story.
+
 ## Research tracks
 
 - **Shepard's trilogy and DLC:** map decisions, political and technological consequences; do not canonize one player's ending.

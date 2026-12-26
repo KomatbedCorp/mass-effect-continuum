@@ -1,5 +1,330 @@
 [
   {
+    "id": "CLM-N7-2020-ANNOUNCE",
+    "statement": "BioWare announced early work on another Mass Effect title in November 2020.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2020-ANNOUNCE"
+    ],
+    "conditions": {},
+    "uncertainty": "No story details or release date."
+  },
+  {
+    "id": "CLM-TGA-2020-N7-RELIC",
+    "statement": "Contemporary reporting identifies an apparent Liara and an N7 fragment in the December 2020 official teaser.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TGA-2020",
+      "SRC-TGA-2020-COVERAGE"
+    ],
+    "conditions": {},
+    "uncertainty": "Visual description via press; owner of fragment, scene year and planet unspecified."
+  },
+  {
+    "id": "CLM-GAMBLE-BOTH-GALAXIES",
+    "statement": "Gamble described the inclusion of two galaxies in the 2020 teaser as deliberate.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-GAMBLE-2020-GALAXIES"
+    ],
+    "conditions": {},
+    "uncertainty": "Does not establish the form or date of contact."
+  },
+  {
+    "id": "CLM-N7-2021-GETH-IMAGE",
+    "statement": "The official 2021 artwork contains a formation widely interpreted as geth-like.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2021-POSTER"
+    ],
+    "conditions": {},
+    "uncertainty": "Not a confirmed living geth, Legion, planet or historical event."
+  },
+  {
+    "id": "CLM-N7-2022-PREPRODUCTION",
+    "statement": "EA described pre-production and work on new and returning settings in November 2022.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2022-BLOG"
+    ],
+    "conditions": {},
+    "uncertainty": "Production description, not plot commitments."
+  },
+  {
+    "id": "CLM-N7-2022-RELAY",
+    "statement": "Contemporary transcription of the 2022 teaser labels a relay construction monitoring record.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2022-TRANSMISSION"
+    ],
+    "conditions": {},
+    "uncertainty": "Exact identifiers need direct frame audit; purpose, builder and era uncertain."
+  },
+  {
+    "id": "CLM-N7-2022-AUDIO",
+    "statement": "BioWare released a cleaned version of its 2022 transmission; reporting describes a voice resembling Liara and geth-like sounds.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2022-TRANSMISSION"
+    ],
+    "conditions": {},
+    "uncertainty": "Speaker identification and meaning not conclusively confirmed; no independent playback in audit."
+  },
+  {
+    "id": "CLM-N7-2022-DATE-HYP",
+    "statement": "The display string containing 90 has been treated as a possible year clue.",
+    "kind": "H",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2022-TRANSMISSION"
+    ],
+    "conditions": {},
+    "uncertainty": "Not enough to infer 2190, 2890, or chronology."
+  },
+  {
+    "id": "CLM-SHEPARD-MERCH-CORRECTED",
+    "statement": "Gamble said a 2022 store description mentioning Shepard was a mistake and had been corrected.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-GAMBLE-2022-MERCH"
+    ],
+    "conditions": {},
+    "uncertainty": "Reject this source as proof of return; not a universal denial of Shepard references."
+  },
+  {
+    "id": "CLM-N7-2023-QUESTIONS",
+    "statement": "Gamble's 2023 post raised past characters, endings, galaxies and Liara among questions the team considered.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2023-BLOG"
+    ],
+    "conditions": {},
+    "uncertainty": "Rhetorical questions are not answers or confirmations."
+  },
+  {
+    "id": "CLM-N7-2023-N7-FIGURE",
+    "statement": "Reports of the 2023 teaser sequence describe an unidentified figure wearing N7-themed clothing.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2023-CLIPS"
+    ],
+    "conditions": {},
+    "uncertainty": "No confirmed identity, player role, service history or gender."
+  },
+  {
+    "id": "CLM-N7-2023-CODES",
+    "statement": "The 2023 packet sequence included EPSILON, OCULON-2819-DEFIANCE and POST-NEBULA, with signal year redacted.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2023"
+    ],
+    "conditions": {},
+    "uncertainty": "Access code not a verified date or title."
+  },
+  {
+    "id": "CLM-N7-2023-MIXED-SPECIES",
+    "statement": "Reporting describes the 2023 promotional artwork as possibly showing Angara and clothed geth.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2023-ART"
+    ],
+    "conditions": {},
+    "uncertainty": "Species, location and coexistence interpretation not confirmed."
+  },
+  {
+    "id": "CLM-N7-2023-NAMES-HYP",
+    "statement": "The teaser labels may reference abandoned names considered for the original game.",
+    "kind": "H",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2023-NAMES"
+    ],
+    "conditions": {},
+    "uncertainty": "Verify cited development-history book; does not imply the sequel's title."
+  },
+  {
+    "id": "CLM-LOCATIONS-2023-RUMOR",
+    "statement": "A 2023 report attributing information to Corden alleged a shift away from open-world design.",
+    "kind": "R",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-RUMOR-2023-LOCATIONS"
+    ],
+    "conditions": {},
+    "uncertainty": "Unverified and mainly gameplay, not evidence for plot."
+  },
+  {
+    "id": "CLM-N7-2024-QUIET",
+    "statement": "The 2024 studio post described a deliberately lighter celebration after Veilguard.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2024"
+    ],
+    "conditions": {},
+    "uncertainty": "No inference about development success or narrative direction."
+  },
+  {
+    "id": "CLM-N7-2025-SHOW",
+    "statement": "The 2025 EA post described a separate Amazon series planned for after the trilogy rather than retelling Shepard's story.",
+    "kind": "O",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-N7-2025-BLOG"
+    ],
+    "conditions": {},
+    "uncertainty": "Plans as of 2025; no basis to assign a shared ending or assume current show status."
+  },
+  {
+    "id": "CLM-EA-2026-PROJECT-END",
+    "statement": "EA announced closure of BioWare and cessation of early development on the next Mass Effect project on October 21 2026.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-EA-2026-CLOSURE"
+    ],
+    "conditions": {},
+    "uncertainty": "Not a statement on every future use of franchise IP."
+  },
+  {
+    "id": "CLM-UNIVERSE-TRAILER-PROVENANCE",
+    "statement": "A reported internal concept trailer surfaced October 22 2026 and was described as authentic by a journalist.",
+    "kind": "R",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-UNIVERSE-TRAILER-REPORT"
+    ],
+    "conditions": {},
+    "uncertainty": "Pre-production material, not final game footage or official release; no raw material accessed."
+  },
+  {
+    "id": "CLM-UNIVERSE-TIME-RUMOR",
+    "statement": "Dantics reportedly described a setting at least roughly six centuries after the Reaper War.",
+    "kind": "R",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-DANTICS-REPORT",
+      "SRC-DANTICS-KOTAKU"
+    ],
+    "conditions": {},
+    "uncertainty": "Same attributed origin; not an exact year or final chronology."
+  },
+  {
+    "id": "CLM-UNIVERSE-ENDINGS-RUMOR",
+    "statement": "Reporting attributed to Dantics a plan to acknowledge different ME3 endings and reduce some differences over centuries.",
+    "kind": "R",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-DANTICS-REPORT",
+      "SRC-DANTICS-KOTAKU"
+    ],
+    "conditions": {},
+    "uncertainty": "Refusal and detailed branch-specific outcomes not established; no approved common history."
+  },
+  {
+    "id": "CLM-UNIVERSE-GETH-RUMOR",
+    "statement": "Reports attributed to Dantics a significant geth power and a connection between galaxies involving their technology.",
+    "kind": "R",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-DANTICS-REPORT",
+      "SRC-DANTICS-KOTAKU"
+    ],
+    "conditions": {},
+    "uncertainty": "Survival after different endings, engineering mechanism and travel duration not given."
+  },
+  {
+    "id": "CLM-UNIVERSE-CAST-RUMOR",
+    "statement": "Dantics reportedly described a new N7 player character and a later-life Liara.",
+    "kind": "R",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-DANTICS-REPORT"
+    ],
+    "conditions": {},
+    "uncertainty": "No final protagonist identity or confirmed relationship outcomes."
+  },
+  {
+    "id": "CLM-UNIVERSE-CHOICE-TIMELINES",
+    "statement": "Toutain reportedly described a development approach using prior choices to produce different timelines.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TOUTAIN-2026"
+    ],
+    "conditions": {},
+    "uncertainty": "Simplified translated account, not proof of diegetic multiverse or shipped save-import feature."
+  },
+  {
+    "id": "CLM-VALENTE-WRITER-ROLE",
+    "statement": "Valente publicly confirmed writing and development work on the cancelled project.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-VALENTE-2026-N7"
+    ],
+    "conditions": {},
+    "uncertainty": "No specific plot disclosure in essay."
+  },
+  {
+    "id": "CLM-VALENTE-FATE-VARIANTS",
+    "statement": "Valente described drafting multiple possible fates of earlier characters, some approved during development and others still pending.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-VALENTE-AMA"
+    ],
+    "conditions": {},
+    "uncertainty": "No named final fates or completed story."
+  },
+  {
+    "id": "CLM-VALENTE-ENDINGS-WORK",
+    "statement": "Valente described work to respect players' ending decisions while enabling a coherent continuation.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-VALENTE-AMA"
+    ],
+    "conditions": {},
+    "uncertainty": "No disclosed final implementation, no guarantee every ending was included."
+  },
+  {
+    "id": "CLM-VALENTE-ANDROMEDA-WORK",
+    "statement": "Valente described collaboration to resolve Andromeda mysteries and connect them to the broader story.",
+    "kind": "T",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-VALENTE-AMA"
+    ],
+    "conditions": {},
+    "uncertainty": "Does not disclose how specific mysteries were answered."
+  },
+  {
+    "id": "CLM-UNIVERSE-BRANCH-HYP",
+    "statement": "A shared future conflict could be presented with branch-specific historical consequences rather than a literal merger of all endings.",
+    "kind": "H",
+    "status": "proposed",
+    "source_ids": [
+      "SRC-TOUTAIN-2026",
+      "SRC-VALENTE-AMA",
+      "SRC-DANTICS-KOTAKU"
+    ],
+    "conditions": {},
+    "uncertainty": "Project evaluation option only; not a claimed reconstruction or accepted story."
+  },
+  {
     "id": "CLM-DISTRESS",
     "statement": "The 2023 teaser transmission references a distress signal from Andromeda.",
     "kind": "O",
